@@ -267,6 +267,7 @@ PTI is ERC20 compliant [[[34]|https://github.com/Paratii-Video/paratii-player/wi
 PTI’s issuance will follow a daily rate of 2400 tokens. The fixed issuance implies a decreasing inflation rate on the outstanding supply, starting from 11.3% in year one and ending with 4,2% after a little more than 15 years.
 
 <img src="https://github.com/Paratii-Video/paratiisite/blob/master/imagens/blueprint-PTIInflationChartP%26B.jpg" width="450">
+
 *PTI's inflation rate on first decade and half.*
 
 After this initial minting period, the *redistribution pool* will rely only on tokens’ circulation within the platform. 
