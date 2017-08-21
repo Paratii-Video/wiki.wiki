@@ -27,7 +27,7 @@ Paratii Player 1.0 - please check back for changes.*
   *  [[III.b. Reputation and Governance|https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#iiib-reputation-and-governance]]	
   *  [[III.c. Proof of Quality|https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#iiic-proof-of-quality]]
   *  [[III.d. Content Policy & Rights|https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#iiid-content-policy--rights]]
-  *  [[III.e. Multiplexing|https://github.com/Paratii-Video/wik/wiki/Paratii-Blueprint#iiie-multiplexing]]
+  *  [[III.e. Multiplexing|https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#iiie-multiplexing]]
 *  [[IV. Proof of View|https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#iv-proof-of-view]]	
 *  [[V. Selling Advertisements|https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#v-selling-advertisements]]
 *  [[VI. The economics of Paratii|https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#vi-the-economics-of-paratii]]
