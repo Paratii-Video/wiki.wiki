@@ -17,7 +17,7 @@ Paratii Player 1.0 - please check back for changes.*
 ## Content			
 
 * [[I. Introduction|https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#i-introduction]]
-  * [[I.a. A novel opportunity in video distribution|https://github.com/Paratii-Video/paratii-player/wiki/Paratii-Blueprint#ia-a-novel-opportunity-in-video-distribution]]  	
+  * [[I.a. A novel opportunity in video distribution|https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#ia-a-novel-opportunity-in-video-distribution]]  	
     * [[First value proposition: in-browser peer-to-peer filesharing|https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#ia-a-novel-opportunity-in-video-distribution]]
     * [[Second value proposition: microeconomic fairness to all key network participants|https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#ia-a-novel-opportunity-in-video-distribution]]	
   *  [[I.b. The vision of Paratii|https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#ib-the-vision-of-paratii]]
