@@ -260,7 +260,7 @@ Future contracts trading will be made available once a proper supply-side platfo
 
 ### VI.a. Issuance Model
 
-Paratii is a token of finite supply: a total amount of 21 million PTI will ever be created. The majority of the supply *(see section VII.b)* will be issued at a constant rate, targeting a period of 17 years to finish issuance.
+Paratii is a token of finite supply: a total amount of 21 million PTI will ever be created. The majority of the supply *(see section VII.b)* will be issued at a constant rate, targeting a period of a little more than 15 years to finish issuance.
 
 PTI is ERC20 compliant [[[34]|https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#ix-references]]. As it’s conventional among similar tokens, PTI will be divisible by 10^18, with larger denominations intended to be used for user level transactions, and smaller scales for accounting and microtransactions.
 
