@@ -33,9 +33,15 @@ To illustrate the most trivial attack on Paratii's video sharing service, let's 
 
 In the most basic sybil attack, an adversary would create an identity that uploads a video and a swarm of identies that upvotes that same video. The content producing identity is rewarded for producing good content while the voting identites gain reputation for voting together. 
 
-The first order sybil attack can be immediately generalized into a network of identies that upload content and upvote each others content.
+The first order sybil attack can be immediately generalized into a network of identites that upload content and upvote each others content.
 
-#### _Proposed Solution: Sacrifice Reputation to Vote_
+#### Proposed Nonsolution: Non Free Identities
+
+If Paratii wanted to act as an oracle for bad content, this would be an obvious way to collect necessary funds to justify the time it will spend reviewing content. 
+
+Aside from making Paratii more like YouTube and similar video sharing ancestors, the user could always find some some number of identities to create for which they would gain more profit uploading and upvoting videos than it costs to create more identities. The reason is if we call <img src="http://mathurl.com/22kf4dt"> the profit per upvote per video, and <img src="http://mathurl.com/32qch9w"> the cost of creating a new identity, the cost of creating N identities is <img src="http://mathurl.com/ycfcpuvz"> and the profit of having them all upload a video and upvote that video is <img src="http://mathurl.com/ybqxg5d8"> (we assume there is already a rule against an identity voting for its own video, which is why it isn't <img src="http://mathurl.com/y9b6pq6s">). We can always find an N such that <img src="http://mathurl.com/ya3p9pep">, namely <img src="http://mathurl.com/y8tq2uuz">.
+
+#### Proposed Solution: Sacrifice Reputation to Vote
 
 As proposed in the Backfeed protocol, sacrificing a nonzero reputation <img src="http://mathurl.com/y9dovst9.png"> to vote would suffice to prevent an attacker from directing a swarm of fake identities voting together since the fake identities would have to acquire reputation in a nontrivial way. This then raises the question of how users acquire reputation. 
 
