@@ -21,15 +21,13 @@ A vote should require some risk on the part of the voter and potential for rewar
 
 The reputation change of the current and previous voters should be completely determined by the current and previous voter reputations at the time of voting. Optionally, one could incorporate their current reputations as well.
 
-### Attacks
-
 In this section we outline a series of increasingly complex attacks on a decentralized reputation system and describe how to mitigate each of them with correspondingly sophisticated reputation schemes. 
 
 The adversary's objective is to reap the benefits of producing highly valued content without actually producing highly valued content. The most vulnerable and commonly exploited aspect of decentralized networks is the sybil attack, in which the adversary creates and directs a swarm of fake identities to behave like an approving crowd.
 
 To illustrate the most trivial attack on Paratii's video sharing service, let's briefly discuss the notion of someone voting for their own video. In this instance, someone uploads a video, upvotes it, and proceeds to profit off of their increase in reputation. This is obviously disallowed and has little real world effect, but this is the effect we are attempting to twart in its simplest form. Identities come and go on a decentralized network, and this makes it difficult to monitor interactions, create a consistent notion of reputation, and create incentives that reward people of altruism. 
 
-#### First Order Sybil Attack
+### First Order Sybil Attack
 
 In the most basic sybil attack, an adversary would create an identity that uploads a video and a swarm of identies that upvotes that same video. The content producing identity is rewarded for producing good content while the voting identites gain reputation for voting together. 
 
@@ -51,9 +49,9 @@ We outline two approaches to this.
 
 Users could, for example, be initially given "the benifet of the doubt" and awarded enough reputation for a small number of votes. In this case, we must be careful that they earn less reputation voting together than they lose casting their initial votes.
 
-If a voter's reputation changes by <img src="http://mathurl.com/y9zb5baf.png"> per vote in perfect accordance with all other votes, gains <img src="http://mathurl.com/6bz4xn2.png"> reputation per upload, gains <img src="http://mathurl.com/y866oneu.png"> per upvote on their upload, we want to ensure that 
+If a voter's reputation changes by <img src="http://mathurl.com/y9zb5baf.png"> per vote in perfect accordance with all other votes, gains <img src="http://mathurl.com/6bz4xn2.png"> reputation per upload, gains <img src="http://mathurl.com/lzhndgq.png"> per upvote on their upload, we want to ensure that 
 
-<img src="http://mathurl.com/ya2rxjj2.png">
+<img src="http://mathurl.com/y7g7h5o3.png">
 
 so the profit gained from the voting fake identities is less than the cost of using them to vote on an upload.
 
@@ -65,10 +63,25 @@ This technique can be used in conjunction with any other approaches. In essence,
 
 Alternatively, one can take any reward function and rescale it to cap at the reputation of the uploader. One could, for example, send the initial calculation of reputation earned through a sigmoid function and multiply by the reputation of the uploader. 
 
+## Haze Attacks
+
+In this situation an attacker does not care about their own reputation, and only seek to target a single user out of malice. They repeatedly downvote or flag the user's videos to decrease their reputation. They may accomplish this with the help of a swarm of fake accounts.
+
+Flagging and jurisdiction will be covered in a separate page.
+
+### Proposed Solution
+
+Users must be limited in how much reputation they can lose from having their videos downvoted. This should happen in the same manner. This can be a percentage of their total reputation should none of their videos have been downvoted, and can asymptotically approach this percentage as more and more videos are downvoted. 
+
+The question is then at what rate it should approach this percentage. If a user has a large following, one would expect a large number of videos downvoted, so the number itself cannot be the correct metric. Indeed, if we look at the percentage of all votes that were downvotes for this user, we can easily use this as a sliding scale that rescales their reputation by a factor. If a user has R reputation, <img src="http://mathurl.com/ycnljlno.png"> staked in downvotes of their videos, and <img src="http://mathurl.com/yc964emc"> staked in upvotes, then their reputation will be decreased by the following amount due to downvotes.
+
+<img src="http://mathurl.com/ydall5ds.png">
+
+for downvotes. <img src="http://mathurl.com/yemlmqa.png" is an arbitrary number between 0 and 1 that serves as a limit to the percentage of their reputation that can be lost due to penalization for downvotes on their videos. 
 ## Possible Cost and Reward Functions
 In this section we outline possible cost and reward functions for voting. The Backfeed protocol is an obvious choice. Comments from @Jelle are much appreciated. The **_cost function_** is the change in reputation incurred from the voter and all previous voters by the act of voting.
 
-#### Backfeed
+### Backfeed
 
 In the Backfeed protocol, we use a cost function, d given by the following formulas.
 
