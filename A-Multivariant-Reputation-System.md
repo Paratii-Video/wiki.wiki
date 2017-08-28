@@ -1,4 +1,4 @@
-# Reputation System
+# A Multivariant Reputation System
 
 We want to be able to reach a decentralized consensus on content quality and the association of tags with it.
 
