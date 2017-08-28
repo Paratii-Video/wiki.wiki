@@ -72,7 +72,7 @@ In this section we outline possible cost and reward functions for voting. The Ba
 
 In the Backfeed protocol, we use a cost function, <img src="https://latex.codecogs.com/gif.latex?\Delta"> given by the following formulas.
 
-For the most recent voter of _k_ votes, the new voter loses some reputation, <img src="http://mathurl.com/yclwybyy.png"> proportional to their current reputation:
+For the most recent voter of k votes, the new voter loses some reputation, <img src="http://mathurl.com/yclwybyy.png"> proportional to their current reputation:
 
 <img src="http://mathurl.com/yczelowm.png">
 
@@ -92,6 +92,10 @@ This can be summarized as "the new voter loses a proportion of their reputation,
 To prevent a swarm of fake identities from bootstrapping their reputation from scratch, we can either not grant them any increase in reputation if their reputation is already greater than that of the uploader, or continuously rescale their increase in reputation such that it infinitesimally approaches that of the uploader. In either case, we would map the cost and reward functions through a nonlinear function. 
 
 In the case of a hard cutoff, we can leave the cost function unaltered when it will not boost the voter's reputation higher than the uploaders, and otherwise set the voter's reputation equal to the uploader's reputation.
+
+#### Rescaling Reputation Boost From Voting
+
+As long as we're cutting off the reputation of the voter to never surpass that of the uploader, we can rescale the reputation gain from voting on each video so if the voter gains no reputation from any other sources, their reputation will asymptotically approach that of the uploader.
 
 ### Large Reputation Holders
 Ideally, reputation should be earned fairly due to a sound self consistent system. However, we consider a taxation system in which users with a large proportion of the network's reputation, might be required to make a mandatory tax donation back to the network. Care should be taken to avoid gaming this system. The user should not know when they would be taxed, so this should probably happen in a probabilistic manner but with a deterministic formula--so everyone knows what they signed up for, but they'll have an increasingly high probability of being taxed as they grow more powerful. This prevents powerful users from riding close to a taxation threshold but never passing it. 
