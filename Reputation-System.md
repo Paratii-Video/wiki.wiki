@@ -70,7 +70,7 @@ In this section we outline possible cost and reward functions for voting. The Ba
 
 #### Backfeed
 
-In the Backfeed protocol, we use a cost function, <img src="https://latex.codecogs.com/gif.latex?\Delta"> given by the following formulas.
+In the Backfeed protocol, we use a cost function, d given by the following formulas.
 
 For the most recent voter of k votes, the new voter loses some reputation, <img src="http://mathurl.com/yclwybyy.png"> proportional to their current reputation:
 
@@ -89,13 +89,31 @@ For previous voters:
 This can be summarized as "the new voter loses a proportion of their reputation, possibly less so if they vote like other people, and all previous voters who voted the same way gain reputation proportional to the contribution of their reputation to the total reputation staked on that vote.
 
 #### Uploader Reputation Ceiling
+
 To prevent a swarm of fake identities from bootstrapping their reputation from scratch, we can either not grant them any increase in reputation if their reputation is already greater than that of the uploader, or continuously rescale their increase in reputation such that it infinitesimally approaches that of the uploader. In either case, we would map the cost and reward functions through a nonlinear function. 
 
 In the case of a hard cutoff, we can leave the cost function unaltered when it will not boost the voter's reputation higher than the uploaders, and otherwise set the voter's reputation equal to the uploader's reputation.
 
 #### Rescaling Reputation Boost From Voting
 
-As long as we're cutting off the reputation of the voter to never surpass that of the uploader, we can rescale the reputation gain from voting on each video so if the voter gains no reputation from any other sources, their reputation will asymptotically approach that of the uploader.
+As long as we're cutting off the reputation of the voter to never surpass that of the uploader, we can rescale the reputation gain from voting on each video so if the voter gains no reputation from any other sources, their reputation will asymptotically approach that of the uploader. The reputation gained can be rescaled by a factor equal the difference between the voter's reputation and the uploader's reputation, divided by uploader's reputation. This fraction will between 0 and 1 and always readjust any cost function so a voter's reputation that starts below an uploader's reputation can never increase higher that uploader's reputation because of their vote.
+
+### _Page Rank and Smart Contract Dispersal_
+
+In this section we propose a different approach in which reputation is represented by tokens transferred between users upon upvoting.
+
+Google's Page Rank was originally designed as a form of decentralized measure of reputation for peer review publications. It became the no famous search engine by applying the same technique to rank web pages based on how often the reference other webpages. This can be adapted to an arbitrary decentralized reputation system. 
+
+Say we have a contract that all users sign that distributes tokens that represent units of reputation to all users. These can, perhaps, be PTI tokens. At set time intervals, the PTI redistribute themselves from each user to the users who uploaded the videos they've liked. If the user has liked more videos than uploaded videos others have liked, they lose their reputation at this cycle. But the moment the upload a video that others like, reputation flows into their account. 
+
+Since reputation is conserved in this system, no set of fake accounts can bootstrap reputation by voting for each other. Any reputation they cumulatively had is redistributed amongst their fake identities but never created nor destroyed. 
+
+Reputation could be safely awarded at the creation of an account in an arbitrary manner too because they can't gain reputation by voting. Reputation can be awarded too for uploading. As long as interactions conserve reputation, this system works. 
+
+Reputation tokens can be embedded as smart contracts that are written to automatically transfer wallets at a predetermined time. It might be wise to have a dual token awarded in return so users gain something from upvoting videos. These tokens will flow in the direction opposite to reputation tokens. That is, they will flow from addresses of uploaders who have been upvoted into the addresses of user who upvoted their videos.
+
+This is a stable system and should be considered further since it is naturally decentralized and should lend itself to a smart contract code. 
 
 ### Large Reputation Holders
+
 Ideally, reputation should be earned fairly due to a sound self consistent system. However, we consider a taxation system in which users with a large proportion of the network's reputation, might be required to make a mandatory tax donation back to the network. Care should be taken to avoid gaming this system. The user should not know when they would be taxed, so this should probably happen in a probabilistic manner but with a deterministic formula--so everyone knows what they signed up for, but they'll have an increasingly high probability of being taxed as they grow more powerful. This prevents powerful users from riding close to a taxation threshold but never passing it. 
