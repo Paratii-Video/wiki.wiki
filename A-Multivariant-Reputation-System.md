@@ -77,7 +77,7 @@ The question is then at what rate it should approach this percentage. If a user 
 
 <img src="http://mathurl.com/ydall5ds.png">
 
-for downvotes. <img src="http://mathurl.com/yemlmqa.png" is an arbitrary number between 0 and 1 that serves as a limit to the percentage of their reputation that can be lost due to penalization for downvotes on their videos. 
+for downvotes. <img src="http://mathurl.com/yemlmqa.png"> is an arbitrary number between 0 and 1 that serves as a limit to the percentage of their reputation that can be lost due to penalization for downvotes on their videos. 
 ## Possible Cost and Reward Functions
 In this section we outline possible cost and reward functions for voting. The Backfeed protocol is an obvious choice. Comments from @Jelle are much appreciated. The **_cost function_** is the change in reputation incurred from the voter and all previous voters by the act of voting.
 
