@@ -51,9 +51,9 @@ We outline two approaches to this.
 
 Users could, for example, be initially given "the benifet of the doubt" and awarded enough reputation for a small number of votes. In this case, we must be careful that they earn less reputation voting together than they lose casting their initial votes.
 
-If a voter loses <img src="http://mathurl.com/y9zb5baf.png"> reputation per vote in perfect accordance with all other votes, gains <img src="http://mathurl.com/y7ndh5sz.png"> reputation for their <img src="http://mathurl.com/y96e4l9g.png"> upvote in perfect accordance with all other votes, and gains <img src="http://mathurl.com/y866oneu.png"> profit per upvote per upload, we want to ensure that 
+If a voter's reputation changes by <img src="http://mathurl.com/y9zb5baf.png"> per vote in perfect accordance with all other votes, gains <img src="http://mathurl.com/6bz4xn2.png"> reputation per upload, gains <img src="http://mathurl.com/y866oneu.png"> per upvote on their upload, we want to ensure that 
 
-<img src="http://mathurl.com/y7faypot.png">
+<img src="http://mathurl.com/ya2rxjj2.png">
 
 so the profit gained from the voting fake identities is less than the cost of using them to vote on an upload.
 
