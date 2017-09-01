@@ -42,7 +42,7 @@ If moderators with more reputation are proportionately asked to moderate more an
 
 Now that we have a system for assuring no conflict of interest between moderators and voters, we need to punish accounts that flag unnecessarily (effectively DDoSing the system). We can do this by first having a stake of reputation in their vote. This stake should be some proportion of their own reputation to be sure extremely reputable voters are affected. The potential gain can also be proportional to their reputation, but this is not strictly necessary. In this sense, someone can gain or loose reputation *exponentially* by flagging videos. This is an appropriate scale of loss and reward since someone should not go flagging videos often, but it's a strong statement when they do.
 
-#### Conserved Reputtaion
+#### Conserved Reputation
 
 If Paratii uses a "conserved reputation" system, then the flaggers' staked reputation can be transferred to the uploader if the moderators decide to keep the video, and transferred from the uploader to the flaggers if the moderators decide to remove the video. 
 
