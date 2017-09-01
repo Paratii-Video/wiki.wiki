@@ -121,7 +121,7 @@ Say we have a contract that all users sign that distributes tokens that represen
 
 Since reputation is conserved in this system, no set of fake accounts can bootstrap reputation by voting for each other. Any reputation they cumulatively had is redistributed amongst their fake identities but never created nor destroyed. 
 
-Reputation could be safely awarded at the creation of an account in an arbitrary manner too because they can't gain reputation by voting. Reputation can be awarded too for uploading. As long as interactions conserve reputation, this system works. 
+~~Reputation could be safely awarded at the creation of an account in an arbitrary manner too because they can't gain reputation by voting. Reputation can be awarded too for uploading. As long as interactions conserve reputation, this system works.~~ We cannot just award reputation for creating an account since this leads to a sybil attack in which someone creates a series of fake accounts to acquire reputation distributed over many fake accounts. They could then even combine the reputation into one large pool. Users would have to upload a video to gain some reputation for voting from the votes of other users.
 
 Reputation tokens can be embedded as smart contracts that are written to automatically transfer wallets at a predetermined time. It might be wise to have a dual token awarded in return so users gain something from upvoting videos. These tokens will flow in the direction opposite to reputation tokens. That is, they will flow from addresses of uploaders who have been upvoted into the addresses of user who upvoted their videos.
 
