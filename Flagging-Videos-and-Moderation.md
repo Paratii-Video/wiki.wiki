@@ -1,4 +1,4 @@
-# Paratti Flagging System
+# Paratii Flagging System
 
 ## Purpose
 
