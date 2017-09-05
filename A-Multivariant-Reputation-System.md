@@ -13,9 +13,9 @@ All content posted in Paratii has the following fields:
  - **Tags**: A series of UTF fields associated with each video entry. Users can choose existing ones or create their own.
  - **Up/Down vote**: An up vote denotes positive feedback from the viewer, while a downvote denotes negative feedback from the viewer.
 
-A _naiive_ system would allow users to vote arbitrarily and weigh them all equally. This system remains vulnerable to a sybil attack in which a user creates a swarm of fake identities to vote together. Reputation provides a means of assessing the odds a given vote is representative of the general community, and can be integrated into a reward system.
+A _naive_ system would allow users to vote arbitrarily and weigh them all equally. This system remains vulnerable to a sybil attack in which a user creates a swarm of fake identities to vote together. Reputation provides a means of assessing the odds a given vote is representative of the general community, and can be integrated into a reward system.
 
-A vote should require some risk on the part of the voter and potential for reward. If they vote in a manner aligned wtih the consensus, they get rewarded with reputation. If they don't, they are penalized. The mathematical nature in which users are rewarded or penalized should be determined with care and ideally be representative of some overarching philosophy.
+A vote should require some risk on the part of the voter and potential for reward. If they vote in a manner aligned with the consensus, they get rewarded with reputation. If they don't, they are penalized. The mathematical nature in which users are rewarded or penalized should be determined with care and ideally be representative of some overarching philosophy.
 
 ## Constraints Given Attack Vectors
 
@@ -25,13 +25,13 @@ In this section we outline a series of increasingly complex attacks on a decentr
 
 The adversary's objective is to reap the benefits of producing highly valued content without actually producing highly valued content. The most vulnerable and commonly exploited aspect of decentralized networks is the sybil attack, in which the adversary creates and directs a swarm of fake identities to behave like an approving crowd.
 
-To illustrate the most trivial attack on Paratii's video sharing service, let's briefly discuss the notion of someone voting for their own video. In this instance, someone uploads a video, upvotes it, and proceeds to profit off of their increase in reputation. This is obviously disallowed and has little real world effect, but this is the effect we are attempting to twart in its simplest form. Identities come and go on a decentralized network, and this makes it difficult to monitor interactions, create a consistent notion of reputation, and create incentives that reward people of altruism. 
+To illustrate the most trivial attack on Paratii's video sharing service, let's briefly discuss the notion of someone voting for their own video. In this instance, someone uploads a video, upvotes it, and proceeds to profit off of their increase in reputation. This is obviously disallowed and has little real world effect, but this is the effect we are attempting to thwart in its simplest form. Identities come and go on a decentralized network, and this makes it difficult to monitor interactions, create a consistent notion of reputation, and create incentives that reward people of altruism. 
 
 ### First Order Sybil Attack
 
-In the most basic sybil attack, an adversary would create an identity that uploads a video and a swarm of identies that upvotes that same video. The content producing identity is rewarded for producing good content while the voting identites gain reputation for voting together. 
+In the most basic sybil attack, an adversary would create an identity that uploads a video and a swarm of identities that upvote that same video. The content producing identity is rewarded for producing good content while the voting identities gain reputation for voting together. 
 
-The first order sybil attack can be immediately generalized into a network of identites that upload content and upvote each others content.
+The first order sybil attack can be immediately generalized into a network of identities that upload content and upvote each others content.
 
 #### Proposed Nonsolution: Non Free Identities
 
@@ -47,7 +47,7 @@ We outline two approaches to this.
 
 ##### Nonzero Initial Reputation and Reputation from Uploading
 
-Users could, for example, be initially given "the benifet of the doubt" and awarded enough reputation for a small number of votes. In this case, we must be careful that they earn less reputation voting together than they lose casting their initial votes.
+Users could, for example, be initially given "the benefit of the doubt" and awarded enough reputation for a small number of votes. In this case, we must be careful that they earn less reputation voting together than they lose casting their initial votes.
 
 If a voter's reputation changes by <img src="http://mathurl.com/y9zb5baf.png"> per vote in perfect accordance with all other votes, gains <img src="http://mathurl.com/6bz4xn2.png"> reputation per upload, gains <img src="http://mathurl.com/lzhndgq.png"> per upvote on their upload, we want to ensure that 
 
