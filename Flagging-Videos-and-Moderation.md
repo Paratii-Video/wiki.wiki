@@ -48,17 +48,22 @@ Moderators should be given a reward X for voting with the majority, and a penalt
 
 Let's assume the next moderator scheduled to vote assigns a probability P that someone would vote to have the video deleted, and the system requires N votes of the same nature to end the voting sequence.
 
-The moderator computes a probability <img src="http://quicklatex.com/cache3/5b/ql_3d7568f49d7d2fb8cd1d89cee853925b_l3.png">
-that the video will be deleted given they vote to delete the video, <img src="http://quicklatex.com/cache3/99/ql_a38bd6a42c0f554889af7a670827fe99_l3.png"> that the video will be deleted given the moderator voted to save the video, <img src="http://quicklatex.com/cache3/4d/ql_80a905a9e51bf3f710daaba2ac079d4d_l3.png"> that the video will be saved given the moderator voted to delete the video, <img src="http://quicklatex.com/cache3/7e/ql_7df0de9bdf776511239c9d44ad03c97e_l3.png"> that the video will be saved given the moderator voted to save the video, <img src="http://quicklatex.com/cache3/20/ql_0155d4cceedc6c5e5cc3d527b6bdaa20_l3.png"> that the video will be saved if they defer, and <img src="http://quicklatex.com/cache3/82/ql_864894881addcf8ddcf036a92c019282_l3.png"> that the video will be deleted if they defer. The moderator is interested in the probability that they will vote with the majority. Assuming the probability that someone will vote to delete the video is <img src="http://quicklatex.com/cache3/b7/ql_5d7e25f271bb62b9ae1446313e9b5bb7_l3.png">, the moderator would choose between voting to delete the video and passing. The expected outcome of voting to delete the video is:
+The moderator computes a probability <img src="http://quicklatex.com/cache3/5b/ql_3d7568f49d7d2fb8cd1d89cee853925b_l3.png"> that the video will be deleted given they vote to delete the video, <img src="http://quicklatex.com/cache3/99/ql_a38bd6a42c0f554889af7a670827fe99_l3.png"> that the video will be deleted given the moderator voted to save the video, <img src="http://quicklatex.com/cache3/4d/ql_80a905a9e51bf3f710daaba2ac079d4d_l3.png"> that the video will be saved given the moderator voted to delete the video, <img src="http://quicklatex.com/cache3/7e/ql_7df0de9bdf776511239c9d44ad03c97e_l3.png"> that the video will be saved given the moderator voted to save the video, <img src="http://quicklatex.com/cache3/20/ql_0155d4cceedc6c5e5cc3d527b6bdaa20_l3.png"> that the video will be saved if they defer, and <img src="http://quicklatex.com/cache3/82/ql_864894881addcf8ddcf036a92c019282_l3.png"> that the video will be deleted if they defer. 
 
+The moderator is interested in the probability that they will vote with the majority. Assuming the probability that someone will vote to delete the video is <img src="http://quicklatex.com/cache3/b7/ql_5d7e25f271bb62b9ae1446313e9b5bb7_l3.png">, the moderator would choose between voting to delete the video and passing. The expected outcome of voting to delete the video is:
+
+\
 <img src="http://quicklatex.com/cache3/42/ql_12d749b58fc362ba905c464e7aacd542_l3.png">
 
 For the moderator to defer, <img src="http://quicklatex.com/cache3/fd/ql_345bc1468a95b192515fe1c9da6d16fd_l3.png">.
 
+\
 Note that <img src="http://quicklatex.com/cache3/7e/ql_71198987b7c412da69e2b3a79baf8e7e_l3.png">.
 
+\
 <img src="http://quicklatex.com/cache3/1f/ql_b7cfeb56618bb739af57cdb728e65c1f_l3.png">
 
+\
 Solving for <img src="http://quicklatex.com/cache3/5b/ql_3d7568f49d7d2fb8cd1d89cee853925b_l3.png"> would suffice
 
 
