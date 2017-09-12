@@ -64,7 +64,7 @@ Note that <img src="http://quicklatex.com/cache3/7e/ql_71198987b7c412da69e2b3a79
 <img src="http://quicklatex.com/cache3/1f/ql_b7cfeb56618bb739af57cdb728e65c1f_l3.png">
 
 \
-Solving for <img src="http://quicklatex.com/cache3/5b/ql_3d7568f49d7d2fb8cd1d89cee853925b_l3.png"> would suffice
+Solving for <img src="http://quicklatex.com/cache3/5b/ql_3d7568f49d7d2fb8cd1d89cee853925b_l3.png"> would suffice.
 
 
 ### Stake Reputation for Bad Flagging
