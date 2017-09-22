@@ -1,10 +1,10 @@
 # Debt, Credit, and Hubs
 
-Here we outline possible means ways to allow users to accrue debt.
+Here we outline possible means ways to allow users to accrue debt and others to gauge their creditworthiness. The objective is to allow users to serve content to anonymous users that may sometimes drain their account by not signing up.
 
 ## Purpose
 
-A typical new commer will want to watch a video before they sign up or make some kind of account. However, the content provider sharing the video stream will need to exchange tokens for a video stream. We may want to allow users to accrue token debt so they can serve anonymous users to encourage new users to sign up.
+A typical newcomer will want to watch a video before they sign up or make some kind of account. However, the content provider sharing the video stream will need to exchange tokens for a video stream. We may want to allow users to accrue token debt so they can serve anonymous users to encourage new users to sign up.
 
 ## Credit Worthiness
 
