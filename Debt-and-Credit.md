@@ -47,7 +47,7 @@ It is important to note that in practice, one may have more than one predictive 
 
 Now, as we make loans, we'd update the values of *a* and *b* to fit the curve and determine how likely users actually are to default on their loans.
 
-Let's say we want our expected returns to be zero on average (since the Paratii avatar is supposed to just supply liquidity and not train the economy). Given a probability of defaulting, Q, and interest rate I, we'd obtain the following expected return.
+Let's say we want our expected returns to be zero on average (since the Paratii avatar is supposed to just supply liquidity). Given a probability of defaulting, Q, and interest rate I, we'd obtain the following expected return.
 
 ![Return on investment](http://latex2png.com/output//latex_312836d596015211bdb6b00b66c75df3.png)
 
