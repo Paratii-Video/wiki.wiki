@@ -45,7 +45,7 @@ We can make another simplifying assumption and say the probability of defecting,
 
 It is important to note that in practice, one may have more than one predictive parameters, but we are trying to work with a simple model to start.
 
-Now, as we make loans, we'd update the values of *a* and *b* to fit the curve and determine how likely users actually are to default on their loans.
+Now, as we make loans, we'd update the values of *a* and *b* to fit the curve and determine how likely users actually are to default on their loans. This can be done using a [standard least squares approach](http://mathworld.wolfram.com/LeastSquaresFittingExponential.html)
 
 Let's say we want our expected returns to be zero on average (since the Paratii avatar is supposed to just supply liquidity). Given a probability of defaulting, Q, and interest rate I, we'd obtain the following expected return.
 
