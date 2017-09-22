@@ -23,7 +23,7 @@ We would almost certainly want to keep a running history of all of these metrics
 Note that with these quantities, we can derive rates by dividing by T. There are some other potentially useful metrics:
 
 - Net worth: W = X - D
-- Projected net worth after time T': W' = (X - D)(1 + T' / T)
+- Projected net worth after time T': W' = W(1 + T' / T)
 
 We can then use a set a means of allowing debt to the PTI redistribution pool or allow users to make their own conclusions and introduce peer to peer lending. These are of course not mutually exclusive options, and would likely complement each other well.
 
@@ -33,7 +33,7 @@ Here we illustrate a sample lending strategy that could be used by the PTI distr
 
 Since the redistribution pool will likely be for new users without an established credit history, we can loan according to account age. We might quantify our objective to maximize the total amount paid back and charge an interest rate based on the expected probability of defaulting such that the expected return is zero.
 
-For a simple model, we want to make a loan to an account of age T with no history and a networth of W PTI stored in the account. To help simplify calculations, we can first operate under the assumption that doubling the amount of PTI in an account is just as likely to mitigate risk as doubling the age of the account. In this case, we can combine T and W with the following quantity:
+For a simple model, we want to make a loan to an account of age T with no history and a net worth of W PTI stored in the account. To help simplify calculations, we can first operate under the assumption that doubling the amount of PTI in an account is just as likely to mitigate risk as doubling the age of the account. In this case, we can combine T and W with the following quantity:
 
 ![Predictive quantity, P](http://latex2png.com/output//latex_ede79174bf7100330bc63777dd02030c.png)
 
@@ -59,7 +59,7 @@ So we now have a formula for the interest rate we can charge given a calculated 
 
 The final question is how to mitigate risk. As the system stands, a new user could ask for all the Paratii tokens in the redistribution pool, get them with an enormous interest rate, and just spend them on something and close the account.
 
-We can start by limiting the number of tokens taken out in the loan to the user's current net worth X - D. If they owe more than they have already, they're too much risk and are refused until they pay off their debt. Within this philosophy, the worst we can do to them is reclaim their X - D net worth (or force them to spend it), and the worst they can do to us is not give back their X - D loan. We could similarly offer the loan a period of time up to the age, T, of the account. The user will always have at least as much time invested the account as the lender spent waiting on a return.
+We can start by limiting the number of tokens taken out in the loan to the user's current net worth divided by the interest rate, W/I. Within this philosophy, the worst case for the debtor is they lose their net worth (or are forcing them to spend it), and the worst that can happen to the lender is lose the same amount in a loan. We could similarly offer the loan a period of time up to the age, T, of the account. The user will always have at least as much time invested the account as the lender spent waiting on a return.
 
 ### Sybil Resistance
 
@@ -81,4 +81,4 @@ In Scenario A, the two identities' respective predictors at time t later will be
 
 Another attack on a credit system might include a swarm of fake users who ask for credit and combine their loaned money for more money than the user could have gotten with only one identity. Since time is not transferable, the user cannot gain more time with the loan by using fake identities. Similarly, if the user splits his or her time earning tokens for several accounts rather than focusing on one, they could either combine the tokens earned for the fake accounts to earn a higher credit limit or get the highest loan possible on each account. Either way, a user that spent 1/4 their time managing three accounts to gain 1/4 the tokens they could have earned with one can either use each fake account to receive for 1/4 the loaned money they could have received for one account or pool the tokens and receive at best exactly what they would have gotten had they stuck with on account from the start.
 
-It is worth noting that if there is a way to earn tokens passively, this system can be defrauded since the user would be better off creating several accounts to earn tokens passively in parallel than using just one account. However, it is fair to assume that any system in which tokens have some notion of value should be constructed in such a way that tokens cannot be easily obtained. In other words, we have bigger problems to deal with if a user can easily generate passive income.
+It is worth noting that if there is a way to earn tokens passively, this system can be defrauded since the user would be better off creating several accounts to earn tokens passively in parallel than using just one account. However, we should generally assume that part of what gives tokens their value is that they require some effort to obtain. The point here is that it does not matter how they are distributed. 
