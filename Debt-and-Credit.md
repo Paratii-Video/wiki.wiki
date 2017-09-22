@@ -35,13 +35,13 @@ Since the redistribution pool will likely be for new users without an establishe
 
 For a simple model, we want to make a loan to an account of age T with no history and X PTI stored in the account. To help simplify calculations, we can first operate under the assumption that doubling the amount of PTI in an account is just as likely to mitigate risk as doubling the age of the account. In this case, we can combine T and X with the following quantity:
 
-![Predictive quantity, P](http://www.HostMath.com/Show.aspx?Code=P%20%3D%20%5Csum_%7Bi%3D0%7D%5E%7BN%7D%20X_i%20T_i)
+![Predictive quantity, P](http://latex2png.com/output//latex_dd21b5a9fff6fd855b09d817c0a613ac.png)
 
 Here we define the predictive parameter, P, as the sum of each account balance X multiplied by the time the user had that balance before a new transaction took place T. In the above equation, we assume N transactions took place. This product effectively provides our measure of investment the user has made in the Paratii system in terms of time and money.
 
 We can make another simplifying assumption and say the probability of defecting, Q, will decrease exponentially with the predictor P.
 
-![Rate of default](http://www.HostMath.com/Show.aspx?Code=Q%20%3D%20a%5Cexp(-b%20P))
+![Rate of default](http://latex2png.com/output//latex_e0b3a76f8dbf4fb45153d74176b2c53d.png)
 
 It is important to note that in practice, one may have more than one predictive parameters, but we are trying to work with a simple model to start.
 
@@ -49,11 +49,11 @@ Now, as we make loans, we'd update the values of *a* and *b* to fit the curve an
 
 Let's say we want our expected returns to be zero on average (since the Paratii avatar is supposed to just supply liquidity and not train the economy). Given a probability of default Q and interest rate I, we'd obtain the following expected return.
 
-![Return on investment](http://www.HostMath.com/Show.aspx?Code=R%20%3D%20(1%20-%20Q)%20I%20-%20Q%20%3D%200)
+![Return on investment](http://latex2png.com/output//latex_312836d596015211bdb6b00b66c75df3.png)
 
 Solving for I, we obtain
 
-![Interest Rate](http://www.HostMath.com/Show.aspx?Code=I%20%3D%20%5Cfrac%7BQ%7D%7B1%20%20-%20Q%7D)
+![Interest Rate](http://latex2png.com/output//latex_c744d354ea6de0554d7226aaa0c46354.png)
 
 So we now have a formula for the interest rate we can charge given a calculated probability of defaulting Q. Q is in turn calculated according to our exponential distribution with parameters *a* and *b* which are continuously updated to match the data collected as users actually pay off their loans or default.
 
