@@ -65,8 +65,20 @@ We can start by limiting the number of tokens taken out in the loan to the user'
 
 A nice property of the predictor P is that it is very Sybil resistant. If a user creates a swarm of fake identities, there is no way for them to increase P by taking out loans to each other and paying off those loans since debt history is not used.
 
+#### Fake users that interact with each other
+
+An easy way for fake identities to defraud a reputation system is for them to interact with each other in such a way that they mimic a history of being rewarded for good behavior by other users. In this section, we prove this impossible given the proposed credit system. 
+
 There is similarly no way for them redistribute their wealth in such a way that P for one identity is greater than the sum of the P values for all the fake identities before the transaction.
 
 Proof:
 
-Assume two identities have predictors P1 and P2 at a certain point in time. Let Scenario A be that the two identities do not interact with each other and Scenario B be that identity 1 gives identity 2 N tokens at this time. In Scenario A, the two identities' respective predictors at time t later will be P1 + t x X1, and P2 + t x X2, where X1 and X2 are the current account balances of the two identities. In Scenario B, we have P1 + t x (X1 - N) and P2 + t x (X2 + N). Note that P1 + P2 remains the same in both scenarios. Since there is no way to merge resources in such a way that the P value of one identity comes out to be greater than the sum of the P value of all available fake identities, the user will have gained (and lost) nothing from dividing their time and resources managing multiple identities.
+Assume two identities have predictors P1 and P2 at a certain point in time. We consider two scenarios. In Scenario A, the identities do not interact with each other. In Scenario B, identity 1 gives identity 2 N tokens. 
+
+In Scenario A, the two identities' respective predictors at time t later will be P1+t*X1, and P2+t*X2, where X1 and X2 are the current account balances of the two identities. In Scenario B, we have P1+t*(X1-N) and P2+t*(X2+N). Note that the sum P1 + P2 remains the same in both scenarios. Since there is no way to merge resources in such a way that the P value of one identity comes out to be greater than the sum of the P value of all available fake identities, the user will have gained (and lost) nothing from dividing their time and resources into managing multiple identities.
+
+#### Fake identities ask for credit first
+
+Another attack on a credit system might include a swarm of fake users who ask for credit and combine their loaned money for more money than the user could have gotten with only one identity. Since time is not transferable, the user cannot gain more time with the loan by using fake identities. Similarly, if the user splits his or her time earning tokens for several accounts rather than focusing on one, they could either combine the tokens earned for the fake accounts to earn a higher credit limit or get the highest loan possible on each account. Either way, a user that spent 1/4 their time managing three accounts to gain 1/4 the tokens they could have earned with one can either use each fake account to receive for 1/4 the loaned money they could have received for one account or pool the tokens and receive at best exactly what they would have gotten had they stuck with on account from the start.
+
+It is worth noting that if there is a way to earn tokens passively, this system can be defrauded since the user would be better off creating several accounts to earn tokens passively in parallel than using just one account. However, it is fair to assume that any system in which tokens have some notion of value should be constructed in such a way that tokens cannot be easily obtained. In other words, we have bigger problems to deal with if a user can easily generate passive income.
