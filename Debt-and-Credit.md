@@ -1,0 +1,72 @@
+# Debt, Credit, and Hubs
+
+Here we outline possible means ways to allow users to accrue debt.
+
+## Purpose
+
+A typical new commer will want to watch a video before they sign up or make some kind of account. However, the content provider sharing the video stream will need to exchange tokens for a video stream. We may want to allow users to accrue token debt so they can serve anonymous users to encourage new users to sign up.
+
+## Credit Worthiness
+
+Ultimately, we need users to have enough invested in their accounts that they probably wouldn't want to "defect" and lose their accounts. Thus we could have some notion of credit in which users are allowed to borrow tokens from each other or the PTI redistribution pool and have some metrics that could be used to determine their creditworthiness.
+
+We first establish possible metrics for creditworthiness. These factors include:
+
+- Age of account (T)
+- Total PTI stored in account (X)
+- Total current debt (D)
+- Reputation (R)
+- Total amount of loaned money returned (H)
+
+We would almost certainly want to keep a running history of all of these metrics throughout the existence of the user's account so a potential lender can inspect statistics pertaining to the user's account. A potential lender will first attempt to mitigate risk, then try to maximize returns on investment (ROI).
+
+Note that with these quantities, we can derive rates by dividing by T. There are some other potentially useful metrics:
+
+- Net worth: X - D
+- Projected net worth after time T': (X - D) x (1 + T' / T)
+
+We can then use a set a means of allowing debt to the PTI redistribution pool or allow users to make their own conclusions and introduce peer to peer lending. These are of course not mutually exclusive options, and would likely complement each other well.
+
+## Sample Lending Strategy for the Redistribution Pool
+
+Here we illustrate a sample lending strategy that could be used by the PTI distribution pool. Since the redistribution pool isn't primarily trying to make a profit, it could serve as a starter lending agent for newcomers. We just want to help new users participate in the system without devaluing it by defaulting on small loans.
+
+Since the redistribution pool will likely be for new users without an established credit history, we can loan according to account age. We might quantify our objective to maximize the total amount paid back and charge an interest rate based on the expected probability of defaulting such that the expected return is zero.
+
+For a simple model, we want to make a loan to an account of age T with no history and X PTI stored in the account. To help simplify calculations, we can first operate under the assumption that doubling the amount of PTI in an account is just as likely to mitigate risk as doubling the age of the account. In this case, we can combine T and X with the following quantity:
+
+![Predictive quantity, P](http://www.HostMath.com/Show.aspx?Code=P%20%3D%20%5Csum_%7Bi%3D0%7D%5E%7BN%7D%20X_i%20T_i)
+
+Here we define the predictive parameter, P, as the sum of each account balance X multiplied by the time the user had that balance before a new transaction took place T. In the above equation, we assume N transactions took place. This product effectively provides our measure of investment the user has made in the Paratii system in terms of time and money.
+
+We can make another simplifying assumption and say the probability of defecting, Q, will decrease exponentially with the predictor P.
+
+![Rate of default](http://www.HostMath.com/Show.aspx?Code=Q%20%3D%20a%5Cexp(-b%20P))
+
+It is important to note that in practice, one may have more than one predictive parameters, but we are trying to work with a simple model to start.
+
+Now, as we make loans, we'd update the values of *a* and *b* to fit the curve and determine how likely users actually are to default on their loans.
+
+Let's say we want our expected returns to be zero on average (since the Paratii avatar is supposed to just supply liquidity and not train the economy). Given a probability of default Q and interest rate I, we'd obtain the following expected return.
+
+![Return on investment](http://www.HostMath.com/Show.aspx?Code=R%20%3D%20(1%20-%20Q)%20I%20-%20Q%20%3D%200)
+
+Solving for I, we obtain
+
+![Interest Rate](http://www.HostMath.com/Show.aspx?Code=I%20%3D%20%5Cfrac%7BQ%7D%7B1%20%20-%20Q%7D)
+
+So we now have a formula for the interest rate we can charge given a calculated probability of defaulting Q. Q is in turn calculated according to our exponential distribution with parameters *a* and *b* which are continuously updated to match the data collected as users actually pay off their loans or default.
+
+The final question is how to mitigate risk. As the system stands, a new user could ask for all the Paratii tokens in the redistribution pool, get them with an enormous interest rate, and just spend them on something and close the account.
+
+We can start by limiting the number of tokens taken out in the loan to the user's current net worth X - D. If they owe more than they have already, they're too much risk and are refused until they pay off their debt. Within this philosophy, the worst we can do to them is reclaim their X - D net worth (or force them to spend it), and the worst they can do to us is not give back their X - D loan. We could similarly offer the loan a period of time up to the age, T, of the account. The user will always have at least as much time invested the account as the lender spent waiting on a return.
+
+### Sybil Resistance
+
+A nice property of the predictor P is that it is very Sybil resistant. If a user creates a swarm of fake identities, there is no way for them to increase P by taking out loans to each other and paying off those loans since debt history is not used.
+
+There is similarly no way for them redistribute their wealth in such a way that P for one identity is greater than the sum of the P values for all the fake identities before the transaction.
+
+Proof:
+
+Assume two identities have predictors P1 and P2 at a certain point in time. Let Scenario A be that the two identities do not interact with each other and Scenario B be that identity 1 gives identity 2 N tokens at this time. In Scenario A, the two identities' respective predictors at time t later will be P1 + t x X1, and P2 + t x X2, where X1 and X2 are the current account balances of the two identities. In Scenario B, we have P1 + t x (X1 - N) and P2 + t x (X2 + N). Note that P1 + P2 remains the same in both scenarios. Since there is no way to merge resources in such a way that the P value of one identity comes out to be greater than the sum of the P value of all available fake identities, the user will have gained (and lost) nothing from dividing their time and resources managing multiple identities.
