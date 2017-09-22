@@ -75,7 +75,7 @@ Proof:
 
 Assume two identities have predictors P1 and P2 at a certain point in time. We consider two scenarios. In Scenario A, the identities do not interact with each other. In Scenario B, identity 1 gives identity 2 N tokens. 
 
-In Scenario A, the two identities' respective predictors at time t later will be P1+t*X1, and P2+t*X2, where X1 and X2 are the current account balances of the two identities. In Scenario B, we have P1+t*(X1-N) and P2+t*(X2+N). Note that the sum P1 + P2 remains the same in both scenarios. Since there is no way to merge resources in such a way that the P value of one identity comes out to be greater than the sum of the P value of all available fake identities, the user will have gained (and lost) nothing from dividing their time and resources into managing multiple identities.
+In Scenario A, the two identities' respective predictors at time t later will be P1+tX1, and P2+tX2, where X1 and X2 are the current account balances of the two identities. In Scenario B, we have P1+t(X1-N) and P2+t(X2+N). Note that the sum P1 + P2 remains the same in both scenarios. Since there is no way to merge resources in such a way that the P value of one identity comes out to be greater than the sum of the P value of all available fake identities, the user will have gained (and lost) nothing from dividing their time and resources into managing multiple identities.
 
 #### Fake identities ask for credit first
 
