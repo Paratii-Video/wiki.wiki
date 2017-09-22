@@ -13,7 +13,8 @@ In this section, we will apply the K-modes algorithm to classify both users and 
 
 In the K-modes algorithm, one creates a series of K categories from the labels applied to data. These labels could be thought of as potential questions we could ask about the data to be classified. Like "Is it green?" or "Did she like that video with the cat?" The K-modes algorithm strives to determine K categories with the most common answers to these questions within each category and the most dissimilarity between categories.
 
-#### Data
+[Python implementation here](https://github.com/nicodv/kmodes/tree/master/kmodes)
+
 
 Each piece of data stores one or more "votes" for each label. For instance, a user would contain a series of labels that correspond to the question "Did you like video X?" and "Did you dislike video X?". A video would have labels of the form "Could this video be tagged as 'T'?", and this label could receive one or more votes by its viewers. For instance, two users could tag the video "cat", and as a piece of data, the video would carry two counts for the label "cat".
 
