@@ -65,7 +65,7 @@ We can start by limiting the number of tokens taken out in the loan to the user'
 
 A nice property of the predictor P is that it is very Sybil resistant. If a user creates a swarm of fake identities, there is no way for them to increase P by taking out loans to each other and paying off those loans since debt history is not used.
 
-#### Fake users that interact with each other
+#### Fake identities that interact with each other
 
 An easy way for fake identities to defraud a reputation system is for them to interact with each other in such a way that they mimic a history of being rewarded for good behavior by other users. In this section, we prove this impossible given the proposed credit system. 
 
