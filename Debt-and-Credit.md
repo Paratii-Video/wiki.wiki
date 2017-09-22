@@ -22,8 +22,8 @@ We would almost certainly want to keep a running history of all of these metrics
 
 Note that with these quantities, we can derive rates by dividing by T. There are some other potentially useful metrics:
 
-- Net worth: X - D
-- Projected net worth after time T': (X - D)(1 + T' / T)
+- Net worth: W = X - D
+- Projected net worth after time T': W' = (X - D)(1 + T' / T)
 
 We can then use a set a means of allowing debt to the PTI redistribution pool or allow users to make their own conclusions and introduce peer to peer lending. These are of course not mutually exclusive options, and would likely complement each other well.
 
@@ -33,11 +33,11 @@ Here we illustrate a sample lending strategy that could be used by the PTI distr
 
 Since the redistribution pool will likely be for new users without an established credit history, we can loan according to account age. We might quantify our objective to maximize the total amount paid back and charge an interest rate based on the expected probability of defaulting such that the expected return is zero.
 
-For a simple model, we want to make a loan to an account of age T with no history and X PTI stored in the account. To help simplify calculations, we can first operate under the assumption that doubling the amount of PTI in an account is just as likely to mitigate risk as doubling the age of the account. In this case, we can combine T and X with the following quantity:
+For a simple model, we want to make a loan to an account of age T with no history and a networth of W PTI stored in the account. To help simplify calculations, we can first operate under the assumption that doubling the amount of PTI in an account is just as likely to mitigate risk as doubling the age of the account. In this case, we can combine T and W with the following quantity:
 
-![Predictive quantity, P](http://latex2png.com/output//latex_45903c5716a2eee5ea0a6be9220823be.png)
+![Predictive quantity, P](http://latex2png.com/output//latex_ede79174bf7100330bc63777dd02030c.png)
 
-Here we define the predictive parameter, P, as the sum of each net worth D, multiplied by the time the user had that balance before a new transaction took place T. In the above equation, we assume N transactions took place. This product effectively provides our measure of investment the user has made in the Paratii system in terms of time and money.
+Here we define the predictive parameter, P, as the sum of each net worth W, multiplied by the time the user had that balance before a new transaction took place T. In the above equation, we assume N transactions took place. This product effectively provides our measure of investment the user has made in the Paratii system in terms of time and money.
 
 We can make another simplifying assumption and say the probability of defecting, Q, will decrease exponentially with the predictor P.
 
