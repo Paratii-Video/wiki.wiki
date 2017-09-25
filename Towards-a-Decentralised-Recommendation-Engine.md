@@ -1,9 +1,9 @@
 # Paratii Recommendation Engine
 ## Purpose
 
-We want to build a system that recommends videos to users based on their previous viewing histories. The information used for this recommendation engine should not include the actual contents of the video since building an entire video processing unit within the Paratii ecosystem should not be necessary given historical user data involving tags and likes.
+The goal here is to build a system that recommends videos to users based on their previous watching histories. The information used for this engine may not include the actual contents of the video since building an entire video processing unit within the Paratii system should not be necessary given historical user data involving tags and likes.
 
-In practice, this means a recommended playlist of videos that follow each video watched, and one or more playlists of recommended videos for the user at their account's homepage.
+In practice, this means recommended playlists and/or videos that follow each video watched, and one or more playlists of recommended videos for the user at his "playlists" homepage.
 
 ## Categorizing Users and Videos with K-modes
 
@@ -36,7 +36,7 @@ When a new label is applied, we compare all the labels applied to the newly labe
 
 We now apply K-modes to the two most important recommendation problems for Paratii:
 
-Recommending a playlist of videos similar to the one watched, and recommending a playlist for a user's account page with videos that the user should find appealing based on their history.
+Recommending a playlist and/or videos similar to the one just watched, and recommending a playlist for a user's "playlists page" with videos that the user should find appealing based on their history.
 
 ##### Video Playlists
 
