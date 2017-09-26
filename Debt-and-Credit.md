@@ -1,6 +1,6 @@
 # Debt, Credit, and Hubs
 
-Here we outline possible means ways to allow users to accrue debt and others to gauge their creditworthiness. The objective is to allow users to serve content to anonymous users that may sometimes drain their account by not signing up.
+The average use case intended for the Paratii player is to have it embedded in webpages and applications, which brings up the matter of anonymous users - those who haven't and might not ever want to register as a new user in Paratii. Here we outline possible means to allow accounts (common users or publishers) to accrue debt, and others to gauge their creditworthiness. The objective is to let users "aid" in serving content to their anonymous counterparts, which may sometimes "drain" their account by not signing up.
 
 ## Purpose
 
