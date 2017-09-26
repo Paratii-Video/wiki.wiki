@@ -37,7 +37,7 @@ For a simple model, we want to make a loan to an account of age T with no histor
 
 ![Predictive quantity, P](http://latex2png.com/output//latex_ede79174bf7100330bc63777dd02030c.png)
 
-Here we define the predictive parameter, P, as the sum of each net worth W, multiplied by the time the user had that balance before a new transaction took place T. In the above equation, we assume N transactions took place. This product effectively provides our measure of investment the user has made in the Paratii system in terms of time and money.
+Here we define the predictive parameter, P, as the sum of each net worth W, multiplied by the time the user had that net worth before it changed due to a new transaction. For example, if a user had a net worth of 7 PTI for 4 minutes, then earned a PTI token and had a net worth of 8 PTI for 5 minutes, you'd have P = 7x4 + 8x5 = 68 PTI minutes. The unit of time isn't important for this metric as long as it's used consistently. In the above equation, we assume N transactions took place. This product effectively provides our measure of investment the user has made in the Paratii system in terms of time and money.
 
 We can make another simplifying assumption and say the probability of defecting, Q, will decrease exponentially with the predictor P.
 
