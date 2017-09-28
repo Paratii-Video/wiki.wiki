@@ -61,6 +61,18 @@ The final question is how to mitigate risk. As the system stands, a new user cou
 
 We can start by limiting the number of tokens taken out in the loan to the user's current net worth divided by the interest rate, W/I. Within this philosophy, the worst case for the debtor is they lose their net worth (or are forcing them to spend it), and the worst that can happen to the lender is lose the same amount in a loan. We could similarly offer the loan a period of time up to the age, T, of the account. The user will always have at least as much time invested the account as the lender spent waiting on a return.
 
+## Sample Lending Strategy: Peer to Peer Maximize Returns
+
+We can take a similar approach to the Paratii Avatar lending system to maximize profits for a lender with a peer to peer lending system. Instead of setting the expected return on investment equal to zero, we set its derivative equal to zero.
+
+![Maximize Returns](http://latex2png.com/output//latex_955aab730b93e86048fb052cfc8e3782.png)
+
+Then we solve for the interest rate as a function of the odds of defecting.
+
+![Interest Rate](http://latex2png.com/output//latex_8c96bb550df624bc1fa53b2d4f6862fa.png)
+
+The constant C is arbitrary can be adjusted to maximize the number of users that take out loans in the first place.
+
 ### Sybil Resistance
 
 A nice property of the predictor P is that it is very Sybil resistant. If a user creates a swarm of fake identities, there is no way for them to increase P by taking out loans to each other and paying off those loans since debt history is not used.
