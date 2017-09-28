@@ -45,3 +45,41 @@ We first refer to the category the video has been placed in due to K-modes clust
 ##### User Playlists
 
 We first apply K-modes to the user as described above, and select the videos with the highest number of likes minus the highest number of likes minus dislikes by within that cluster. We then knock off all the videos the user has already seen, and we have a neatly curated list of highly rated videos by similar users that the current one hasn't seen. The list can be continuously updated as the user watches videos suggested by it.
+
+## Introduction to Neural Networks
+
+Neural networks currently drive a wide variety of predictive frameworks. They have been used to translate texts, identify pictures, and even write music. In the most general case, they are given labels about something and return one or more new labels. 
+
+For the purposes of this section, we outline how to use a shallow neural network to recommend videos to users given the user's likes and dislikes, and who has liked and disliked different videos. It's worth noting that there are many ways to creatively design complex network architectures that solve this problem. In this section we want to explore but the simplest design.
+
+### Neurons and Weighted Voting
+
+In machine learning, a neuron is something that takes a label (an answer to any question) and returns a number. The label is usually first represented by a number or a set of numbers. Like a "yes" or "no" answer to a question might be represented by a "1" or a "0" respectively. A question like is it "red, green or blue" might have an answeras a series of numbers, {1, 0, 0} for "red", {0, 1, 0} for "blue" and {0, 0, 1} for "green" (called "one-hot vectors). You might also have a label for "how hot is it?" that is a number that takes a range.
+
+Neurons track a few internal parameters internally that are used to turn input labels into output labels. As the parameters are changed, the neuron will produce different output labels from the same set of inputs labels. During the "training" phase, output labels can be compared against true labels, and the internal paramters are changed so the neuron is more likely to produce the true output labels given those same input labels.
+
+#### Combining Neurons into a Network
+
+Neural networks can be composed of many neurons strung together such that one or more outputs of one neuron feed into the inputs of other neurons. It turns out feeding the output of one neuron into the input of another can be loosely thought of as creating a "higher order" thought process which greatly increases the potential complexity in the network's decision making capability. If one neuron is used to label something "red" "green" or "blue", the next one might combine this neuron's output with many others to decide if we are looking at a dog, a street sign, or a firetruck. Okay, this is oversimplified a bit, but I think it provides good intuition for analyzing neural network structures. We will stick with a shallow network without any layering of neurons.
+
+### Using Single Sigmoid Layer To Recommend Videos
+
+A very simple neural network achitecture consists of one neuron that votes for different labels based on a series of inputs. It does so with what is called a sigmoid function. The input labels answer the question "Did user X like video Y?" and "Did user X dislike video Y?" for all users X and vidoes Y in the system. The output label answers the question "Would this user like video Y?" for all videos Y in the system.
+
+In our example, an answer of "yes" is represented by a "1" and "no" is "0". As an output, each user is assigned a sigmoid function that recommends videos. This sigmoid function returns a number between 0 and 1 for each video in the Paratii system that could be recommended to the user. The sigmoid function contains two internal parameters used to connect each input label to each video that the network might recommend.
+
+Each user is assigned one sigmoid layer. The user's sigmoid layer consists of one sigmoid unit per video on the Paratii system. Each sigmoid unit contains two paramters per like and dislike recorded on the Paratii system. For ease of computation, this list can be truncated to N randomly chosen ratings. New sigmoid units can be added as new videos are added to the system. 
+
+Each sigmoid unit computes a weighted sum of the likes and dislikes of all other users (each represented as a 1 or a 0) then sends the result through a [sigmoid function](https://en.wikipedia.org/wiki/Sigmoid_function). This results in a number between 1 and 0. An output closer to 1 represents a higher confidence of a user liking the corresponding video. The top k outputs are recommended on the user's playlist. When a user watches a video, the corresponding sigmoid unit is dropped.
+
+When a user actually chooses a video, the weights are updated using [backpropagation](https://en.wikipedia.org/wiki/Backpropagation) to make better recommendations.
+
+Note that this can be done completely offline. When a user connects to the player, the current weights are loaded into the player and updated as the video makes choices. The wieghts should be synced to the blockchain or a third party database periodically so the user can pickup where they left off the next time they connect to the Paratii player.
+
+### Using GRUs to Recommend the Next Video
+
+We can modify the above sigmoid approach by using recurrent neural networks to recommend the next video a user should watch given what they just watched. The system would operate almost identically to the sigmoid version except the sigmoids are replaced with [GRUs](https://en.wikipedia.org/wiki/Gated_recurrent_unit). GRUs have an extra set of internal paramters that are updated continuously as the user chooses videos to watch out of the top K choices presented. A GRU can be thought of as a function that locks in on how to  *transition* between videos rather than the best video itself.
+
+What's interesting about recurrent units like GRUs is that they contain information derived from their entire history of recieving inputs. Like sigmoids and all neurons, they have weights which are adjusted so they produce the best possible predictions. Recurrent units however also have "state" vectors that are changed between inputs. 
+
+A user's history of clicking recommendations uniquely represents them as an individual within the recommendation engine through their state vectors. Since the GRU's weights encode transitions given state vectors, users can share weights and only be given their own state vectors that change as they use the system. The weights become the fruit of Paratii gathering information about user behaviors and each user's state vectors encode how the user interacts with the weights to recommend the best video. 
