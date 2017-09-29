@@ -58,7 +58,7 @@ In machine learning, a neuron is something that takes a label (an answer to any 
 
 Neurons track a few internal parameters internally that are used to turn input labels into output labels. As the parameters are changed, the neuron will produce different output labels from the same set of inputs labels. During the "training" phase, output labels can be compared against true labels, and the internal paramters are changed so the neuron is more likely to produce the true output labels given those same input labels.
 
-#### Combining Neurons into a Network
+### Combining Neurons into a Network
 
 Neural networks can be composed of many neurons strung together such that one or more outputs of one neuron feed into the inputs of other neurons. It turns out feeding the output of one neuron into the input of another can be loosely thought of as creating a "higher order" thought process which greatly increases the potential complexity in the network's decision making capability. If one neuron is used to label something "red" "green" or "blue", the next one might combine this neuron's output with many others to decide if we are looking at a dog, a street sign, or a firetruck. Okay, this is oversimplified a bit, but I think it provides good intuition for analyzing neural network structures. We will stick with a shallow network without any layering of neurons.
 
