@@ -9,8 +9,6 @@ The objectives should be to streamline the process for the publisher to begin to
 -Offer loans via credit wallets that help others bootstrap their systems (can earn money)
 -Search for and broadcast relevant content (costs money)
 
-# Interface and Customizations
-
 ## Storage and Bandwidth
 
 Since Paratii is completely decentralized, it will be helpful to have volunteer nodes act as relays. The relays can cache popular content and broadcast it when needed. This is very similar to the SWEAR part of the [SWARM whitepaper](http://swarm-gateways.net/bzz:/theswarm.eth/ethersphere/orange-papers/1/sw%5E3.pdf).
