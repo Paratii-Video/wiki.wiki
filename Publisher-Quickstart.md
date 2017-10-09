@@ -1,13 +1,16 @@
 # Publisher Quickstart
 
-Here we outline a minimal software package for publishers to support the Paratii ecosystem with their own streaming services. This publisher should be able to easily bootstrap their own YouTube/Vimeo/etc that taps into the Paratii network.
+Here we outline a minimal software package for publishers to support Paratii's distributed infrastructure with their own available resources, becoming part of "the backbone" of the system, as much as they're willing to. Publishers of any size should be able to easily bootstrap their own video distribution infrastructure that taps into the Paratii network.
 
-The objectives should be to streamline the process for the publisher to begin to broadcast content. As per the current design of the Paratii system, this package should allow the publisher to do any combination of the following to various extents:
+The objectives are: 
+- (1) to streamline the process for the publisher to begin broadcasting content.
+- (2) to decentralise a range of activities that are either too CPU-intensive or insecure to be performed by in-browser nodes;
+- (3) to offer an extra source of revenue to publishers and independent producers, allowing them to effectively put "skin in the game" in the form of storage and computing resources to earn rewards from the network. As per the current design of the Paratii system, this package should allow the publisher to do any combination of the following to various extents:
 
--Cache content and relay it to other users and publishers (earns money)
--Transcode videos (earns money)
--Offer loans via credit wallets that help others bootstrap their systems (can earn money)
--Search for and broadcast relevant content (costs money)
+- Cache content and relay it to other users and publishers (earns money)
+- Transcode videos (earns money)
+- Offer loans via `creditWallets` that help others bootstrap their usage (can earn money through interest)
+- Search for and broadcast relevant content (costs money)
 
 ## Storage and Bandwidth
 
