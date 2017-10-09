@@ -5,16 +5,19 @@ Here we outline a minimal software package for publishers to support Paratii's d
 The objectives are: 
 - (1) to streamline the process for the publisher to begin broadcasting content.
 - (2) to decentralise a range of activities that are either too CPU-intensive or insecure to be performed by in-browser nodes;
-- (3) to offer an extra source of revenue to publishers and independent producers, allowing them to effectively put "skin in the game" in the form of storage and computing resources to earn rewards from the network. As per the current design of the Paratii system, this package should allow the publisher to do any combination of the following to various extents:
+- (3) to offer an extra source of revenue to publishers and independent producers, allowing them to effectively put "skin in the game" in the form of storage and computing resources;
+- (4) (_under consideration_) to polish the system's incentive structure by providing lock-up functions that bond some rewards to staking.
 
-- Cache content and relay it to other users and publishers (earns money)
-- Transcode videos (earns money)
-- Offer loans via `creditWallets` that help others bootstrap their usage (can earn money through interest)
-- Search for and broadcast relevant content (costs money)
+As per the current design of the Paratii system, this package should allow the publisher to do any combination of the following to various extents:
+
+- Cache content and relay it to other users and publishers (earns tokens via filesharing accounting).
+- Transcode videos (earns tokens).
+- Offer loans via `creditWallets` that help anonymous or early users bootstrap their usage by covering initial costs (can earn tokens through interest).
+- Search for and broadcast relevant content (costs money).
 
 ## Storage and Bandwidth
 
-Since Paratii is completely decentralized, it will be helpful to have volunteer nodes act as relays. The relays can cache popular content and broadcast it when needed. This is very similar to the SWEAR part of the [SWARM whitepaper](http://swarm-gateways.net/bzz:/theswarm.eth/ethersphere/orange-papers/1/sw%5E3.pdf).
+Since Paratii is projected to be completely decentralized, it will be helpful to have volunteer nodes act as relays. The relays can cache popular content and broadcast it when needed. This is very similar to the SWEAR part of the [SWARM whitepaper](http://swarm-gateways.net/bzz:/theswarm.eth/ethersphere/orange-papers/1/sw%5E3.pdf).
 
 Users should be able to customize how much space they want to rent for caching and how much bandwidth they will offer for relaying content and messages through the peer to peer network. 
 
