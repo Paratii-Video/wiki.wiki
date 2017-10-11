@@ -10,9 +10,9 @@ The objectives are:
 
 As per the current design of the Paratii system, this package should allow the publisher to do any combination of the following to various extents:
 
-- Cache content and relay it to other users and publishers (earns tokens via filesharing accounting).
+- Cache content and relay it to other users and publishers (earns tokens via file sharing accounting).
 - Transcode videos (earns tokens).
-- Offer loans via `creditWallets` that help anonymous or early users bootstrap their usage by covering initial costs (can earn tokens through interest).
+- Offer loans via `creditWallet`s that help anonymous or early users bootstrap their usage by covering initial costs (can earn tokens through interest).
 - Search for and broadcast relevant content (costs money).
 
 ## Storage and Bandwidth
@@ -23,7 +23,13 @@ Users should be able to customize how much space they want to rent for caching a
 
 ## Transcoding Videos
 
-Storing transcoded replicas of videos will increase the load on the network. For every format a video should have, it will need a stored replica, and require more users to rent their hardware for storage and bandwidth. There is no reason users cannot rent their hardware to transcode videos. In fact, it may make sense for the same users the rent their storage and bandwidth to cache and relay videos should also be given the opportunity to transcode the videos they store. In doing so, they will produce a new video with a new hash. 
+Assigning transcoding jobs to distributed agents isn't the toughest of challenges: the issue is to have a system for quality control, that checks the work done or being done by possibly untrusted peers. [Livepeer](https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md) has a protocol and set of economic incentives that make a solid proposal for such.
+
+With distributed transcoding, seeking files among peers poses an extra issue. Deciding a format of video to request is straightforward in a schema where one expects uniform availability (no-brainer: small screen and low bandwidth means you go for a low-res video; a 4k screen on fiber asks for the best). In Paratii's case, one doesn't need only the most suitable format for his client, but also to take into account how many peers around have that specific file.
+
+Storing transcoded replicas of videos would drastically increase the load on the network. However it makes sense for users to lend their CPUs to transcode files they already have stored. In doing so, they will produce a new video with a new hash. 
+
+Requesting clients can can either ping nearby nodes for a proof, consult an index, or follow some statistical assumption, based on a state that's recalculated every time new files/formats are uploaded. Seeking might be an issue on small networks, but on a large enough one, this evens out. Most users will use mid-range resolution, so that'll be the fastest to load; fewer users with decent connections will choose +1080p formats, but they also have higher bandwidth, so they can seed these files faster compared to the average peer in the network.
 
 ### Attacking by False Transcoding
 
@@ -31,7 +37,7 @@ An attacker might claim to have transcoded a video when in practice have uploade
 
 ## Credit Wallets
 
-An in-depth analysis of possible Paratii credit analysis, see [here](https://github.com/Paratii-Video/wiki/wiki/Debt-and-Credit). We will just go over the concept of a credit wallet here for the purposes of allowing others to get started on the network.
+For an in-depth analysis of Paratii's credit system, see [here](https://github.com/Paratii-Video/wiki/wiki/Debt-and-Credit). We will just go over the concept of a `creditWallet` here for the purposes of allowing others to get started on the network.
 
 Like most scenarios, a lending wallet should come with the prepackaged bundle of settings within the publisher quickstart package. The publisher should be given the opportunity to choose what proportion of ETH and PTI in their wallet can be lent to others and set an interest rate. It should come with a whitelist of addresses which are approved to spend ETH and PTI on. This is to prevent Sybil attacks in which someone takes out loans using fake identities and transfers the loans to a real account, thereby sacrificing the fake identities that default on the loan.
 
