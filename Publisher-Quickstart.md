@@ -35,7 +35,7 @@ Requesting clients can can either ping nearby nodes for a proof, consult an inde
 
 An attacker might claim to have transcoded a video when in practice have uploaded completely different content.
 
-LivePeer intends to mitigate this attack by randomly verifying transcoded video segments with TrueBit. This is an expensive processes, and essentially treats TrueBit as a blackbox. But it may be the most straightforward approch to the problem. 
+LivePeer intends to mitigate this attack by randomly verifying transcoded video segments with TrueBit. This is an expensive processes, and essentially treats TrueBit as a blackbox. However, it may be the most straightforward approch to the problem. 
 
 Alternatively, we could implement a majority rules scenario, where videos are stored according to a unique unhashed identifier that includes the video format. The hash is looked up from this name server and when the network is queried for the corresponding hash, we could implement a "majority rules" scenario in which the most frequent hash returned by the network is taken to be the correct hash. From there, the users that have that hash stored on their system are given the opportunity to procure chunks of that video for the end user. This eliminates the possibility of fake hashes so long as more than 50% of the transcoders for each video are honest.
 
