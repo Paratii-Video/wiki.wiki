@@ -31,10 +31,6 @@ Storing transcoded replicas of videos would drastically increase the load on the
 
 Requesting clients can can either ping nearby nodes for a proof, consult an index, or follow some statistical assumption, based on a state that's recalculated every time new files/formats are uploaded. Seeking might be an issue on small networks, but on a large enough one, this evens out. Most users will use mid-range resolution, so that'll be the fastest to load; fewer users with decent connections will choose +1080p formats, but they also have higher bandwidth, so they can seed these files faster compared to the average peer in the network.
 
-### Attacking by False Transcoding
-
-An attacker might claim to have transcoded a video when in practice have uploaded completely different content. This attack can be mitigated if the videos are stored according to a unique unhashed identifier that includes the video format. The hash is looked up from this name server and when the network is queried for the corresponding hash, we could implement a "majority rules" scenario in which the most frequent hash returned by the network is taken to be the correct hash. From there, the users that have that hash stored on their system are given the opportunity to procure chunks of that video for the end user. This eliminates the possibility of fake hashes so long as more than 50% of the transcoders for each video are honest.
-
 ## Credit Wallets
 
 For an in-depth analysis of Paratii's credit system, see [here](https://github.com/Paratii-Video/wiki/wiki/Debt-and-Credit). We will just go over the concept of a `creditWallet` here for the purposes of allowing others to get started on the network.
