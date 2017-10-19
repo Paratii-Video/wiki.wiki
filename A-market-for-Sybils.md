@@ -4,7 +4,7 @@
 
 Sybil attacks. Attackers have incentives to create "fake" users and views. For example:
 
- * If creators get rewarded on the basis of views, they gain by creating fake views. 
+ * Creators get rewarded on the basis of the quantity of views, they gain by creating fake views. 
  * The ideas we are bouncing around about bootstrapping and "lending": if we give anonymous users a "microloan" of PTI to spend on bootstrapping the download process. The attack would then create many false accounts, get the microloans, and "fake" the spending
  
 This is not a problem that can easy be solved by a single algorithm. Fraud detection is difficult because attackers can adapt and will evolve. 
@@ -20,5 +20,7 @@ But here is another idea:
 What we do is put _all_ views that are reported by our players on a market. The core Paratii system is not concerned about fake users. Instead, the problem is pushed further down the line, to  "resellers", who can, **depending on the use case and the purposes** try to filter out bad cases or not. 
 
  * For example, for the ad market, Paratii (or external agents working "for" Paratii) is basically offering bundles of views for sale. These bundles may be of different types: 1000 "registered female users in age group 30-39" will cost more than "1000 registerd or anonymous users that have IP addresses in a range of XY". In any case, we will let the market of views handle this problem. It does not matter much for this market if the sybil rate is very high (say 99%), it just means that a bundle of 1000 arbitrary views will be very cheap (because you are basically buying sybils).
+
  * Similar for the "bootstrapping microloans". A lender here has a a market on which anonymous new users are on offer - but the lender will have some information about this new anonymous user: perhaps a referral link, perhaps an IP address, the video he is watching, the timing of the view... the lender can do a risk analysis on the basis of this profile, and decide to grant or deny the loan, and  if granted, decide on an interest rate corresponding to the estimated risk.
- 
+
+  * There is one specific case in which our model does presuppose that Paratii itself has a fraud detection mechanism: the "proof of quality" mechanism that decides how much creators get paid from the redistribution pool. 
