@@ -1,4 +1,6 @@
-# the problem
+**warning: speculative ideas ahead**
+
+# The problem
 
 Sybil attacks. Attackers have incentives to create "fake" users and views. For example:
 
