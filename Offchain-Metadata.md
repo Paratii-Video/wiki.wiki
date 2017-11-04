@@ -7,7 +7,7 @@ Storing data on the blockchain is prohibitively expensive. There has been some e
 ## IPFS Options and  Resources
 IPFS could potentially store mutable data with the following systems (in development at the time of this writing):
 
-* [InterPLanetary Naming System](https://github.com/ipfs/faq/issues/16)
+* [InterPlanetary Naming System](https://github.com/ipfs/faq/issues/16)
 * [InterPlanetary Record System](https://github.com/ipfs/specs/tree/master/iprs) 
 * [Git style versioning in IPFS datastructures](https://github.com/ipfs/notes/issues/23)
 
