@@ -4,7 +4,7 @@
 _Jelle Gerbrandy jelle@paratii.video, Felipe Sant’Ana felipe@paratii.video
 Paulo Perez paulo@paratii.video, Diego di Caro diego@paratii.video_ 
 
-_[paratii.video](www.paratii.video)_ | _August 2017_ | _version 0.2_ | _**under adjustments**_
+_[paratii.video](www.paratii.video)_ | _August 2017_ | _version 0.2_ | _**under adjustment**_
 
 ## Abstract				
 
