@@ -7,7 +7,7 @@ Storing data on the blockchain is prohibitively expensive. There has been some e
 ## IPFS Options and  Resources
 IPFS could potentially store mutable data with the following systems (in development at the time of this writing):
 
-* [InterPLanetary Naming System](https://github.com/ipfs/faq/issues/16)
+* [InterPlanetary Naming System](https://github.com/ipfs/faq/issues/16)
 * [InterPlanetary Record System](https://github.com/ipfs/specs/tree/master/iprs) 
 * [Git style versioning in IPFS datastructures](https://github.com/ipfs/notes/issues/23)
 
@@ -37,7 +37,7 @@ data object {
 
 The `signature` field would involve a signature of all IPFS node public keys approved to make child commits. The keys should sign a hash of a record that includes all fields *except* the signature. The parent should be a hash of the entire parent data object (signature and all) that can be found on the IPFS filesystem.
 
-The `validator` as described by the IPRS specs is a hash of a function that checks the validity of the data object. While this is useful in its own right, the idea can also be adapted to check for *updates* of the existing data object. This function might query each of the public key addresses in the multisignature for updated files of the hash of the current file. This could be done using the IPLD/IPNS system with links. Each node with a public key in the signature stores a link with an address given by a parent record that points to the hash of a child commit. The function could check whether any of these links exist on the public keys. If a child commit is found, either a conflict resolution rule must be established, or the system can use CFDT (conflict-free distributed replicated data-type) as seen in the Peerpad system described below. Peerpad also makes use of the IPFS `pubsub` functionality in which updates snapshots upon updates by peers.
+The `validator` as described by the IPRS specs is a hash of a function that checks the validity of the data object. While this is useful in its own right, the idea can also be adapted to check for *updates* of the existing data object. This function might query each of the public key addresses in the multisignature for updated files of the hash of the current file. This could be done using the IPLD/IPNS system with links. Each node with a public key in the signature stores a link with an address given by a parent record that points to the hash of a child commit. The function could check whether any of these links exist on the public keys. If a child commit is found, either a conflict resolution rule must be established, or the system can use CFDT (conflict-free distributed replicated data-type) as seen in the Peerpad system described below. Peerpad also makes use of the IPFS [pubsub](https://ipfs.io/blog/25-pubsub/) functionality in which updates snapshots upon updates by peers.
 
 Note that `validators` can also be Ethereum smart contract addresses.
 
@@ -51,5 +51,7 @@ In addition to existing and emerging IPFS functionality, there are third-party d
 Orbit-db stores arbitrary key-value data over IPFS, however, we need to further investigate the degree to which this database is distributed under the hood.
 
 ## Peerpad
-Peerpad uses [Y.js](https://github.com/y-js/yjs) to store text files as CRDT and performs a constant update of the document through peer to peer communication. A snapshot is stored in an updated database backend, which in the case of Peerpad is IPFS. This can be very useful for offchain updates of data. In fact, it might be a good idea to employ `web3.js` event hooks to initialize peer to peer communications in a similar manner. The final IPFS address of the new snapshot should, however, be periodically updated on the blockchain. This process could conceivably be combined in the peer to peer communication when `web3.js` events trigger updates on IPFS. When the hash is updated, a smart contract is contacted to update the hash of the metadata on the blockchain. Within this system, Paratii could use any appropriate (in memory) database and simply store the hash of the database state on IPFS.
+Peerpad uses [Y.js](https://github.com/y-js/yjs) to store text files as CRDT and performs a constant update of the document through peer to peer communication. A snapshot is stored in an updated database backend, which in the case of Peerpad is IPFS. This can be very useful for offchain updates of data. In fact, it might be a good idea to employ `web3.js` event hooks to initialize peer to peer communications in a similar manner. The final IPFS address of the new snapshot should, however, be periodically updated on the blockchain.
+
+This process could conceivably be combined in the peer to peer communication when `web3.js` events trigger updates on IPFS. When the hash is updated, a smart contract is contacted to update the hash of the metadata on the blockchain. Within this system, Paratii could use any appropriate (in memory) database and simply store the hash of the database state on IPFS.
 
