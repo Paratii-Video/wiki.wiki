@@ -1,6 +1,6 @@
 # Roadmap for January 2018
 
-* get the embeddable player 2.0 working. [--> https://github.com/Paratii-Video/paratii-mediaplayer/projects/1]
+* get the embeddable player 2.0 working. [[https://github.com/Paratii-Video/paratii-mediaplayer/projects/1]]
 
 * create the uploader [--> https://github.com/Paratii-Video/paratii-portal/projects/1]
    * finish the transcoder v0.0.3 (API/CLI)
