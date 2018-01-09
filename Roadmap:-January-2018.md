@@ -13,7 +13,7 @@ Preconditions for both uploader and embeddable player are:
 
 ## Task highights :-)
 
-- [x] UX for embeddable player [[https://github.com/Paratii-Video/paratii-mediaplayer/issues/20]]
+- [x] UX for embeddable player [[https://github.com/Paratii-Video/paratii-portal/issues/46]]
 - [ ] implement UX for embeddable player 
 - [ ] UX for portal
 - [ ] Implement UX for portal
