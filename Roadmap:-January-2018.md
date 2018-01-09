@@ -13,26 +13,34 @@ Preconditions for both uploader and embeddable player are:
 
 ## Task highights :-)
 
-- [x] UX for embeddable player 
-  - Specifications are here: [[https://github.com/Paratii-Video/paratii-portal/wiki/Player-Specifications]]
-  - The design is here: [[https://github.com/Paratii-Video/paratii-mediaplayer/issues/13]]
-- [ ] implement UX for embeddable player 
-- [ ] UX for portal [[https://github.com/Paratii-Video/paratii-portal/issues/46]]
-- [ ] Implement UX for portal
-- [ ] Portal can play vids
-- [ ] User can upload in portal
-  - [ ] implement flow
-  - [ ] implement paratii-lib full round trip (upload-transcode-gethash-publish)
+
+- UX for embeddable player 
+  - [x] Specifications are here: [[https://github.com/Paratii-Video/paratii-portal/wiki/Player-Specifications]]
+  - [x] The design is here: [[https://github.com/Paratii-Video/paratii-mediaplayer/issues/13]]
+  - [ ] implement UX for embeddable player 
+- UX for portal https://github.com/Paratii-Video/paratii-portal/issues/46
+  - [x] Portal Specs: https://github.com/Paratii-Video/paratii-portal/wiki/Portal-Specifications
+  - [ ] Create Design
+  - [ ] Implement UX style
+- Portal functionality:
+  - [ ] Portal handles account
+  - [ ] Portal can play vids
+  - [ ] User can upload in portal:full round trip (upload-transcode-gethash-publish)
   - [ ] add payments (deposit-upload-transcode-publish-pay)
-- [ ] Implement paratii-db
+- Paratii-db https://github.com/Paratii-Video/paratii-db
   - [ ] scaffolding
   - [ ] implement basic functionality needed for current sprint (i.e. indexing of all video data)
   - [ ] deploy
 - [ ] Sharing
   - [ ] set headers for sharing
-  - [ ] ombed
+  - [ ] oembed
+
+## not part of deliverables but something we should think about:
+
+- Economic incentives/disincentives for uploading (i.e. manage use access to transcoder using tokens)
+
 
 ## not necessarily in scope
 
-* playlists 
+* playlists and playlist management
 * 
