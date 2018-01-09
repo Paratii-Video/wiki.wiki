@@ -1,3 +1,5 @@
+**This document describes the stack of our prototype, and is outdated (we dropped meteor)**
+
 # Purpose
 This document is meant to help debrief newcomers on the technical aspects of the codebase. Possible use cases are new team members who are trying to learn where to look for logic and when existing team members need to interface with unfamiliar aspects of the code.
 
