@@ -1,15 +1,11 @@
 # Roadmap for January 2018
 
-* get the embeddable player 2.0 working. --> [[https://github.com/Paratii-Video/paratii-mediaplayer/projects/1]]
-
-* create the uploader [[https://github.com/Paratii-Video/paratii-portal/projects/1]]
+* get the **embeddable player 0.2** working. https://github.com/Paratii-Video/paratii-mediaplayer/projects/1
+* make a fist version of the portal 0.1 that includes upload functionality. https://github.com/Paratii-Video/paratii-portal/projects/1]]
    * finish the transcoder v0.0.3 (API/CLI)
-   * implement token based spam protection.
-
-Preconditions for both uploader and embeddable player are:
-
-  * release paratii-lib for browser v0.0.1 [--> https://github.com/Paratii-Video/paratii-lib/projects/1]
-  * set up `paratii-db` v0.0.1 [--> ...]
+   
+* release paratii-lib for browser v0.0.1 https://github.com/Paratii-Video/paratii-lib/projects/1
+* set up `paratii-db` v0.0.1 https://github.com/Paratii-Video/paratii-db/projects/1
 
 ## Task highights :-)
 
