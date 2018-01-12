@@ -5,6 +5,7 @@
    * finish the transcoder v0.0.3 (API/CLI)
 * release **paratii-lib v0.1**  https://github.com/Paratii-Video/paratii-lib/projects/1
 * set up **paratii-db` v0.1** https://github.com/Paratii-Video/paratii-db/projects/1
+* transocding and ipfs infrastructure
 
 ## Task highights :-)
 
