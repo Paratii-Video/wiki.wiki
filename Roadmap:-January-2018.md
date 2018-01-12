@@ -10,13 +10,12 @@
 
 ### Embeddable Player v0.2
 
-Embeddable Player:
- - [ ] make clappr extension for "embeddable player"
- - make showcase (?)
- - include `paratii-lib`
- - wallet management, get video info
 
-  - UX for embeddable player 
+ - [ ] make clappr extension for "embeddable player"
+ - [ ] make showcase (?)
+ - [ ] include `paratii-lib`
+ - [ ] wallet management, get video info
+ - UX for embeddable player 
     - [x] Specifications are here: [[https://github.com/Paratii-Video/paratii-portal/wiki/Player-Specifications]]
     - [x] The design is here: [[https://github.com/Paratii-Video/paratii-mediaplayer/issues/13]]
     - [ ] implement UX for embeddable player 
