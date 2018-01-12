@@ -8,11 +8,21 @@
 
 ## Task highights :-)
 
+### Embeddable Player v0.2
 
-- UX for embeddable player 
-  - [x] Specifications are here: [[https://github.com/Paratii-Video/paratii-portal/wiki/Player-Specifications]]
-  - [x] The design is here: [[https://github.com/Paratii-Video/paratii-mediaplayer/issues/13]]
-  - [ ] implement UX for embeddable player 
+Embeddable Player:
+ - [ ] make clappr extension for "embeddable player"
+ - make showcase (?)
+ - include `paratii-lib`
+ - wallet management, get video info
+
+  - UX for embeddable player 
+    - [x] Specifications are here: [[https://github.com/Paratii-Video/paratii-portal/wiki/Player-Specifications]]
+    - [x] The design is here: [[https://github.com/Paratii-Video/paratii-mediaplayer/issues/13]]
+    - [ ] implement UX for embeddable player 
+
+### Portal v0.1
+
 - UX for portal https://github.com/Paratii-Video/paratii-portal/issues/46
   - [x] Portal Specs: https://github.com/Paratii-Video/paratii-portal/wiki/Portal-Specifications
   - [ ] Create Design
@@ -22,13 +32,13 @@
   - [ ] Portal can play vids
   - [ ] User can upload in portal:full round trip (upload-transcode-gethash-publish)
   - [ ] add payments (deposit-upload-transcode-publish-pay)
+
+### DB
+
 - Paratii-db https://github.com/Paratii-Video/paratii-db
   - [ ] scaffolding
   - [ ] implement basic functionality needed for current sprint (i.e. indexing of all video data)
   - [ ] deploy
-- [ ] Sharing
-  - [ ] set headers for sharing
-  - [ ] oembed
 
 ## not part of deliverables but something we should think about:
 
