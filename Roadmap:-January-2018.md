@@ -1,11 +1,12 @@
-# Roadmap for January 2018
+# Goals for January 2018
 
 * get the **embeddable player v0.2** working. https://github.com/Paratii-Video/paratii-mediaplayer/projects/1
 * make a fist version of the **portal v0.1** that includes upload functionality. https://github.com/Paratii-Video/paratii-portal/projects/1
 
 * release **paratii-lib v0.1**  https://github.com/Paratii-Video/paratii-lib/projects/1
 * set up **paratii-db` v0.1** https://github.com/Paratii-Video/paratii-db/projects/1
-* **transcoder v0.0.3** (API/CLI) and ipfs infrastructure
+* have a funcitional **transcoder v0.0.3** (API/CLI) and ipfs infrastructure https://github.com/Paratii-Video/transcoder
+* **paratii-contracts v0.x**: https://github.com/Paratii-Video/paratii-contracts
 
 ## Task highights :-)
 
