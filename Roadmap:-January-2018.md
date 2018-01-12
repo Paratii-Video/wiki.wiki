@@ -2,10 +2,10 @@
 
 * get the **embeddable player v0.2** working. https://github.com/Paratii-Video/paratii-mediaplayer/projects/1
 * make a fist version of the **portal v0.1** that includes upload functionality. https://github.com/Paratii-Video/paratii-portal/projects/1
-   * finish the transcoder v0.0.3 (API/CLI)
+
 * release **paratii-lib v0.1**  https://github.com/Paratii-Video/paratii-lib/projects/1
 * set up **paratii-db` v0.1** https://github.com/Paratii-Video/paratii-db/projects/1
-* transocding and ipfs infrastructure
+* **transcoder v0.0.3** (API/CLI) and ipfs infrastructure
 
 ## Task highights :-)
 
