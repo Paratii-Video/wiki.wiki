@@ -42,4 +42,6 @@ Before being able to accept transcoding jobs, the transcoder must put money in e
 [4] In the current iteration, pinning is done by the transcoding service, so all next steps are not part of the first iteration. In "The Future", this whole "pinning" part should be taken care of the by fileCoin protocol. An open question regards the payment for this pinning - which depends on the protocol used (For example, the payment comes from the portal, will probably be locked in some onchain contract or payment channel, and then, on a tit-for-tat basis, be paid out to the pinner for the duration of the pinning period.. )
 
  
+------------
 
+See https://github.com/Paratii-Video/wiki/issues/21 for discussions about this page
