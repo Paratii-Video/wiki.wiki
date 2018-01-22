@@ -14,7 +14,10 @@
 
 - UX for portal https://github.com/Paratii-Video/paratii-portal/issues/46
   - [x] Portal Specs: https://github.com/Paratii-Video/paratii-portal/wiki/Portal-Specifications
-  - [ ] Create Design
+  - [ ] Create Design: 
+        - [x] Design for upload tool: https://github.com/Paratii-Video/paratii-portal/issues/60
+        - [ ] Design for player: https://github.com/Paratii-Video/paratii-portal/issues/67
+        - [x] Design for embeddable player
   - [ ] Implement UX style
 - Portal functionality:
   - [ ] Portal handles account
