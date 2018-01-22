@@ -10,18 +10,6 @@
 
 ## Task highights :-)
 
-### Embeddable Player v0.2
-
-
- - [ ] make clappr extension for "embeddable player"
- - [ ] make showcase (?)
- - [ ] include `paratii-lib`
- - [ ] wallet management, get video info
- - UX for embeddable player 
-    - [x] Specifications are here: [[https://github.com/Paratii-Video/paratii-portal/wiki/Player-Specifications]]
-    - [x] The design is here: [[https://github.com/Paratii-Video/paratii-mediaplayer/issues/13]]
-    - [ ] implement UX for embeddable player 
-
 ### Portal v0.1
 
 - UX for portal https://github.com/Paratii-Video/paratii-portal/issues/46
@@ -33,6 +21,17 @@
   - [ ] Portal can play vids
   - [ ] User can upload in portal:full round trip (upload-transcode-gethash-publish)
   - [ ] add payments (deposit-upload-transcode-publish-pay)
+
+
+### Embeddable Player v0.2
+
+
+ - [x] include `paratii-lib`
+ - [ ] wallet management, get video info
+ - UX for embeddable player 
+    - [x] Specifications are here: [[https://github.com/Paratii-Video/paratii-portal/wiki/Player-Specifications]]
+    - [x] The design is here: [[https://github.com/Paratii-Video/paratii-mediaplayer/issues/13]]
+    - [ ] implement UX for embeddable player 
 
 ### DB
 
