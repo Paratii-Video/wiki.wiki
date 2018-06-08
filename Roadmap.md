@@ -1,6 +1,5 @@
 # Road map
 
-See our [PM board](https://github.com/Paratii-Video/paratii-player/projects/1) or [longer-term milestones](https://github.com/Paratii-Video/wiki/wiki/Paratii-Blueprint#viia-road-map).
+See our [PM board] for more granular plans.
 
-Also:
-  * [[Roadmap:-Ethereum,-decentralization,-and-scaling]]
+![](https://paratii.video/dist/assets/images/roadmap/map.png)
