@@ -11,22 +11,22 @@ See our PM boards ([here](https://github.com/Paratii-Video/paratii-portal/projec
 - [Paratii portal web app - _alpha_](https://paratii.video/join) (June 2018).
 
 # High-level milestones
-### Q3 2018
+### Q3 2018 (TBD)
 Tech: TCR trial. Public testnet softlaunch of token.
-<br> Organisational: fund responsibly 
+<br> Organisational: TBD (all below) 
 <br>Community: 
 
-### Q4 2018
+### Q4 2018 (TBD)
 Tech: token contracts on mainnet.
 <br>Organisational: 
 <br>Community:
 
-### Q1-Q2 2019
+### Q1-Q2 2019 (TBD)
 Tech: decentralised transcoding. Token abstraction (pay in ETH or LPT). 
 <br>Organisational:
-<br>Community: media comps. Offchain attribution engine.
+<br>Community: Offchain attribution engine.
 
-### Q3-Q4 2019
+### Q3-Q4 2019 (TBD)
 Tech:
 <br>Organisational:
 <br>Community:
