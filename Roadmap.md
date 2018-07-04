@@ -15,7 +15,7 @@ See our PM boards ([here](https://github.com/Paratii-Video/paratii-portal/projec
 ### Q3 2018
 **Tech:** Tipping feature and primitive revenue tracking. Canonical TCR implementation and public testnet softlaunch of token. Wallet software auditing. 
 **<br> Organisational:** Filling missing positions in development and product team. Initiating content fostering program. Research and mapping of existing practical curatorship work formats. Formatting out-of-the-box offering for large volume content owners.
-<br>Community: Softlaunch of web app for content onboarding. Launch of Around the Block webseries + distribution through embedded Paratii player.
+<br>**Community**: Softlaunch of web app for content onboarding. Launch of Around the Block webseries + distribution through embedded Paratii player.
 
 ### Q4 2018
 **Tech:** TCPs + delegation on TCR implementation. Launching token contract on mainnet.
@@ -23,11 +23,11 @@ See our PM boards ([here](https://github.com/Paratii-Video/paratii-portal/projec
 <br>**Community:** Solidifying content fostering program with tangible benefits (e.g. studio or support offered) to active creators (100+). Initiating pilot programs with 3+ partnering publishers to register content on Paratii or distribute it through the embedded player. 
 
 ### Q1-Q2 2019 (TBD)
-Tech: integration of Paratii.JS with decentralised transcoding. Token abstraction on testnet. Second web app developed and delivered.   
-<br>Organisational:
-<br>Community: Offchain attribution engine for 
+**Tech**: integration of Paratii.JS with decentralised transcoding. Token abstraction on testnet. Second web app developed and delivered.   
+<br>**Organisational**:
+<br>**Community**: Offchain attribution engine for 
 
 ### Q3-Q4 2019 (TBD)
-Tech: token abstraction in main net. 
-<br>Organisational:
-<br>Community:
+**Tech**: token abstraction in main net. 
+<br>**Organisational**:
+<br>**Community**:
