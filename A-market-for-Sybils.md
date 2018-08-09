@@ -17,9 +17,11 @@ Here is another idea:
 
 # A market for views
 
-What we do is put _all_ views that are reported by our players on a market. This will be a large and various "pool" of users - from anonymous probably-bot-nets to registered users that have an email and a profile pic. 
+What we do is put _all_ views that are reported by our players on a market, and thereby have the the market compete for solutions for sybil/fraud detection rather than trying the solve the problem by ourselves. 
 
-For these last type of users, we (could imagine) ask them for more personal info. (This can be on an opt-in basis, we can pay them for giving these data, etc)). So for a small (?) part of users we do have ome demographic info. (Also the profile pic basically already tells us sex and age
+The market will offer a large and various "pool" of user views for sale, ranging from anonymous probably-bot-nets to registered users that have an email and a profile pic and a known history. 
+
+For these last type of users, we (could imagine) ask them for more personal info. (This can be on an opt-in basis, we can pay them for giving these data, etc)). So for a small (?) part of users we do have ome demographic info. 
 
 The core Paratii system is not concerned about fake users. Instead, the problem of detecting fake users is pushed further down the line, to a market in which "bundlers", who can, **depending on the use case and the purposes** try to filter out bad cases or not. 
 
