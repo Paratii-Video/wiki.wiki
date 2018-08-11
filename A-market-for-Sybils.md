@@ -1,4 +1,4 @@
-**warning: speculative ideas ahead**
+**⚠️ Warning: speculative ideas ahead**
 
 # The problem
 
