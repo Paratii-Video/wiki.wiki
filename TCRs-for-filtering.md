@@ -1,5 +1,5 @@
 # TCRs for filtering
-Paratii will employ *token curated registries* as a means of collective curation. The Paratii TCR is a smart contract with internal mechanisms for accepting or rejecting participants that keeps a secure record of videos taken as *reputable* by token holders. Its native token is the PTI, and it is used as a means of staking. The TCR lives under the assumption that its participants' interests are aligned as for including reputable videos and excluding non-reputable videos, which happens through a propose-challenge mechanism. 
+Paratii can employ *token curated registries* as a means of collective curation. The Paratii TCR is a smart contract with internal mechanisms for accepting or rejecting participants that keeps a secure record of videos taken as *reputable* by token holders. Its native token is the PTI, and it is used as a means of staking. The TCR lives under the assumption that its participants' interests are aligned as for including reputable videos and excluding non-reputable videos, which happens through a propose-challenge mechanism. 
 
 The Foundation states initially two kinds of content it’ll pursue to curb, and thus asks for the help of token holders (further guidelines to be laid out in a separate document):
 
