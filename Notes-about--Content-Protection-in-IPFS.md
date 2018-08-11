@@ -1,14 +1,11 @@
-
-Document describing details and research about encrypting videos for delivery to end users via IPFS for Paratii.
-
 # Preface
 
-The intention of Paratii is to offer creators a fair way to earn income for their created videos, by having people pay to watch the said video content on Paratii. That requires a robust system of content protection that would prevent people from accessing and distributing content they haven’t paid for (meaning not having been granted a viewing or distribution license).
+The intention of Paratii is to offer creators a fair way to earn income for their created videos. One way of doing do incurs having people pay to watch the said video content on Paratii. That requires a robust system of content protection that would prevent people from accessing and distributing content they haven’t paid for (meaning not having been granted a viewing or distribution license).
 The problem with protecting content is to balance the many factors that come into play when dealing with content protection or DRM, so that the viewer gets a fast and smooth user experience while still enabling the creator to protect their content and Intellectual Property.
 
 # DRM Technology requirements
 
-The DRM tech behind Paratii ideally needs to satisfy the following requirements:
+Any DRM-like tech integrated into Paratii ideally needs to satisfy the following requirements:
 - Preventing unauthorized download or viewing of content
 - Fingerprinting the downloaded files so that an authorized viewer cannot anonymously distribute them
 - Not utilize unique content for each user, in order to keep the advantages of IPFS and P2P delivery of videos
@@ -28,7 +25,4 @@ Potential solutions
 | Combination of all of the above | |
 
 
-
-Unfortunately, it appears that there are no more viable or more secure methods for protection of content other than what was described. The limiting factor is the requirement that the video remain the same for each user thus being able to leverage the IPFS distribution.
-
-My recommendation is to utilize the 3 methods described above in a single solution and to use that, alongside legal means, to disincentivize and dissuade piracy of the content as well as preventing most copying and unauthorized sharing of the videos.
+The limiting factor is the requirement that the video remain the same for each user thus being able to leverage the IPFS distribution. Disincentivizing and dissuading piracy of the content as well as preventing most copying and unauthorized sharing of the videos likely requires the utilisation of the 3 methods described above in a single solution.
