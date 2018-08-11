@@ -1,4 +1,3 @@
-# Paratii Recommendation Engine
 ## Purpose
 
 The goal here is to build a system that recommends videos to users based on their previous watching histories. The information used for this engine may not include the actual contents of the video since building an entire video processing unit within the Paratii system should not be necessary given historical user data involving tags and likes.
