@@ -2,7 +2,7 @@
 Paratii went through diverse phases, after the ultimate goal to **carve out new revenue streams for content makers, and to enable video applications that can operate independently of the web's monopolies**. Work in the project began as a research effort between Brazil and Italy, grew to a venture-backed ~10 core team supported by a Foundation, and dissolved back into a fully distributed, all open source, no-profit framework.  
 
 ## Contributors
-Paratii alumni went on to work / worked at places like [NuBank](https://www.nubank.com.br/), [Hubspot](https://hubspot.com/), [OpenLaw](https://openlaw.io/)/[Consensys](https://new.consensys.net/), [DaoStack](https://daostack.io/), [Paradigma Capital](https://medium.com/paradigma-capital), and others. They've made contributions to popular libraries such as [js-libp2p](https://github.com/libp2p/js-libp2p-secio/issues/92#issuecomment-326837656), [js-ipfs](https://github.com/ipfs/js-ipfs/issues/1088#issuecomment-401555159), [ethereumjs-devp2p](https://github.com/ya7ya/ethereumjs-devp2p-webrtc), kleros and go-peerflix. 
+Paratii alumni went on to work / worked at places like [NuBank](https://www.nubank.com.br/), [Hubspot](https://hubspot.com/), [OpenLaw](https://openlaw.io/)/[Consensys](https://new.consensys.net/), [DaoStack](https://daostack.io/), [Protocol Labs](https://protocol.ai), [Paradigma Capital](https://medium.com/paradigma-capital), and others. They've made contributions to popular libraries such as [js-libp2p](https://github.com/libp2p/js-libp2p-secio/issues/92#issuecomment-326837656), [js-ipfs](https://github.com/ipfs/js-ipfs/issues/1088#issuecomment-401555159), [ethereumjs-devp2p](https://github.com/ya7ya/ethereumjs-devp2p-webrtc), kleros and go-peerflix. 
 
 All the people below have contributed to the Paratii codebase somehow, from late 2016 onwards, or had direct influence over it, by working alongside the development team. The list is in loose chronological order, counting from the first contribution. The _**last update was on August 2018**_.
 
@@ -58,6 +58,9 @@ _HTML, CSS, JS (Less.js); FitC and FWA awards won for projects with global clien
 
 ### 🇺🇸[Alex Eftimiades](https://github.com/aeftimia) - Research Scientist
 _University of Baltimore graduate in Physics, intern at NASA Goddard Space Flight Center, pythonist, data scientist & threat analyst._
+
+### 🇵🇱[Agata Krych](https://dribbble.com/agatakrych) - Brand designer
+Illustration artist, icon designer and branding magician.
 
 ### 🇺🇸[Benjamin Baum](https://github.com/bent0b0x) - React developer
 _University of Cornell alumnus and former research assistant, senior software engineer at Hubspot._
