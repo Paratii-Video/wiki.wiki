@@ -30,6 +30,8 @@ _USP Computer Science graduate, full stack developer with a knack for databases.
 ### 🇧🇷[Felipe Brigalante](https://github.com/fbrigalante) - Javascript developer
 _USP Computer Science graduate, image recognition software developer, engineer @ Nubank._
 
+(the USPians wrote a grad thesis on their OS contribution to Paratii: [link](https://linux.ime.usp.br/~mrocha/mac0499/public/monografia.pdf))
+
 ### 🇧🇷[Isabela Taccolini](https://www.linkedin.com/in/isabelast/) - Frontend Developer
 _Founder of _Nao Aguento Quanto_ media platform, partner @ LifHub studio, developed early institutional frontend for Paratii._
 
